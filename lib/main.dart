@@ -1,6 +1,6 @@
+import 'package:bork_app/pages/welcome_page.dart';
 import 'package:bork_app/theme/app_theme.dart';
 import 'package:flutter/material.dart';
-import 'pages/home_page.dart';
 import 'pages/onboarding_page.dart';
 import 'app_state.dart';
 import 'widgets/loading_screen.dart';
@@ -36,7 +36,7 @@ class MyApp extends StatelessWidget {
           }
 
           // If it's not the first launch, navigate to the HomePage
-          return HomePage();
+          return WelcomePage();
         },
       ),
     );

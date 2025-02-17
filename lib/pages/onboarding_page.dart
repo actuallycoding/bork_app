@@ -2,8 +2,7 @@ import 'package:bork_app/theme/app_content.dart';
 import 'package:flutter/material.dart';
 import '../app_state.dart'; // Import the AppState class
 import '../widgets/onboarding_screen.dart'; // Import the OnboardingScreen class
-import 'home_page.dart'; // Import the HomePage class
-import '../theme/app_theme.dart';
+import 'welcome_page.dart'; // Import the WelcomePage class
 
 class OnboardingPage extends StatefulWidget {
   @override
@@ -14,10 +13,10 @@ class OnboardingPageState extends State<OnboardingPage> {
   final PageController _pageController = PageController();
   int _currentPage = 0;
 
-  void _navigateToHome() {
+  void _navigateToWelcome() {
     Navigator.pushReplacement(
       context,
-      MaterialPageRoute(builder: (context) => HomePage()),
+      MaterialPageRoute(builder: (context) => WelcomePage()),
     );
   }
 
@@ -30,6 +29,7 @@ class OnboardingPageState extends State<OnboardingPage> {
         description: onboardingDescription,
         currentPage: _currentPage,
         totalPages: 3,
+        onNavigateToWelcome: _navigateToWelcome, // Ensure this is passed
         pageController: _pageController,
       ),
       OnboardingScreen(
@@ -38,6 +38,7 @@ class OnboardingPageState extends State<OnboardingPage> {
         description: onboardingDescription2,
         currentPage: _currentPage,
         totalPages: 3,
+        onNavigateToWelcome: _navigateToWelcome, // Ensure this is passed
         pageController: _pageController,
       ),
       OnboardingScreen(
@@ -50,7 +51,7 @@ class OnboardingPageState extends State<OnboardingPage> {
         onLastPageNext: () async {
           await AppState().markOnboardingComplete();
         },
-        onNavigateToHome: _navigateToHome,
+        onNavigateToWelcome: _navigateToWelcome,
         pageController: _pageController,
       ),
     ];
