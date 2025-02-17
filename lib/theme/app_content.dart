@@ -6,5 +6,12 @@ const String onboardingDescription2='Include information about your dog’s bree
 const String onboardingTitle3='Start swiping!';
 const String onboardingDescription3='Once you’ve created your dog’s profile, you can start swiping through potential matches.';
 
+//Welcome screen content
+const String welcomeTitle='BORK';
+const String welcomeDescription='Bork is the app for finding dog playdates and companionship. Get started today!';
+const String loginButtonText='Log In';
+const String signUpButtonText='Sign Up';
+
+//Image paths
 const String iconRoundPath = 'assets/images/bork-icon-round.png';
 const String logoPath = 'assets/images/bork-logo.png';

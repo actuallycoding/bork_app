@@ -68,7 +68,7 @@ class OnboardingScreen extends StatelessWidget {
                     height: 10.0,
                     width: currentPage == index ? 20.0 : 10.0,
                     decoration: BoxDecoration(
-                      color: currentPage == index ? ColorPalette.secondary : Colors.grey,
+                      color: currentPage == index ? ColorPalette.secondary : ColorPalette.lightAccent,
                       borderRadius: BorderRadius.circular(5.0),
                     ),
                   );
@@ -106,7 +106,7 @@ class OnboardingScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: screenHeight * 0.02, // Adjust font size based on screen height
                 fontWeight: FontWeight.bold,
-                color: ColorPalette.primary,
+                color: ColorPalette.secondary,
               ),
             ),
           ),
