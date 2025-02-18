@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'color_palette.dart';
 
+// A class that defines the app's theme data
 class AppTheme {
   // Light Theme
   static ThemeData lightTheme = ThemeData.light().copyWith(

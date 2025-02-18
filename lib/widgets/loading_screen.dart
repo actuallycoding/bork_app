@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'loading_indicator.dart'; 
 import '../theme/app_content.dart';
 
+// A screen widget that displays a loading indicator
 class LoadingScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
@@ -12,13 +13,13 @@ class LoadingScreen extends StatelessWidget {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Image.asset(iconRoundPath),
-                Image.asset(logoPath),
+                Image.asset(iconRoundPath), // Display the round icon
+                Image.asset(logoPath), // Display the logo
               ],
             ),
           ),
           Center(
-            child: LoadingIndicator(),
+            child: LoadingIndicator(), // Display the loading indicator
           ),
         ],
       ),

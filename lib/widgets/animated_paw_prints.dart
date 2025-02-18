@@ -1,6 +1,7 @@
 import 'package:bork_app/theme/color_palette.dart';
 import 'package:flutter/material.dart';
 
+// A widget that displays an animated paw print icon
 class AnimatedPawPrint extends StatefulWidget {
   @override
   AnimatedPawPrintState createState() => AnimatedPawPrintState();

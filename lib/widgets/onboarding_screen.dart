@@ -2,16 +2,17 @@ import 'package:bork_app/theme/color_palette.dart';
 import 'package:flutter/material.dart';
 import '../widgets/circular_button.dart'; // Import the CircularButton class
 
+// A screen widget for onboarding with multiple pages
 class OnboardingScreen extends StatelessWidget {
-  final String image;
-  final String title;
-  final String description;
-  final bool isLastPage;
-  final int currentPage;
-  final int totalPages;
-  final VoidCallback? onLastPageNext;
-  final VoidCallback? onNavigateToWelcome;
-  final PageController pageController;
+  final String image; // Image path for the onboarding screen
+  final String title; // Title text
+  final String description; // Description text
+  final bool isLastPage; // Indicates if this is the last page
+  final int currentPage; // Current page index
+  final int totalPages; // Total number of pages
+  final VoidCallback? onLastPageNext; // Callback for the last page next button
+  final VoidCallback? onNavigateToWelcome; // Callback to navigate to the welcome screen
+  final PageController pageController; // Controller for page navigation
 
   OnboardingScreen({
     required this.image,
@@ -54,6 +55,7 @@ class OnboardingScreen extends StatelessWidget {
     );
   }
 
+  // Builds the image widget
   Widget _buildImage(double screenWidth, double screenHeight) {
     return SizedBox(
       width: screenWidth * 0.5,
@@ -62,6 +64,7 @@ class OnboardingScreen extends StatelessWidget {
     );
   }
 
+  // Builds the title widget
   Widget _buildTitle(double screenHeight) {
     return Text(
       title,
@@ -72,6 +75,7 @@ class OnboardingScreen extends StatelessWidget {
     );
   }
 
+  // Builds the description widget
   Widget _buildDescription(double screenHeight) {
     return Text(
       description,
@@ -82,6 +86,7 @@ class OnboardingScreen extends StatelessWidget {
     );
   }
 
+  // Builds the page indicators
   Widget _buildPageIndicators() {
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
@@ -102,6 +107,7 @@ class OnboardingScreen extends StatelessWidget {
     );
   }
 
+  // Builds the navigation button
   Widget _buildNavigationButton() {
     return CircularButton(
       onPressed: isLastPage
@@ -123,6 +129,7 @@ class OnboardingScreen extends StatelessWidget {
     );
   }
 
+  // Builds the skip button
   Widget _buildSkipButton(double screenWidth, double screenHeight) {
     return Positioned(
       top: screenHeight * 0.05,

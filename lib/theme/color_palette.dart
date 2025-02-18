@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+// A class that defines the color palette for the app
 class ColorPalette {
   // Primary and Secondary Colors
   static const Color primary = Color(0xFFFFA726); // Paw-sitive Orange
