@@ -37,111 +37,117 @@ class OnboardingScreen extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              SizedBox(
-                width: screenWidth *
-                    0.5, // Adjust width as a percentage of screen width
-                height: screenHeight *
-                    0.3, // Adjust height as a percentage of screen height
-                child: Image.asset(image),
-              ),
-              SizedBox(
-                  height: screenHeight *
-                      0.03), // Adjust spacing based on screen height
-              Text(
-                title,
-                style: TextStyle(
-                  fontSize: screenHeight *
-                      0.03, // Adjust font size based on screen height
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
-              SizedBox(
-                  height: screenHeight *
-                      0.02), // Adjust spacing based on screen height
-              Text(
-                description,
-                textAlign: TextAlign.center,
-                style: TextStyle(
-                  fontSize: screenHeight *
-                      0.02, // Adjust font size based on screen height
-                ),
-              ),
-              SizedBox(
-                  height: screenHeight *
-                      0.03), // Adjust spacing based on screen height
-              Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: List.generate(totalPages, (index) {
-                  return AnimatedContainer(
-                    duration: Duration(milliseconds: 300),
-                    margin: EdgeInsets.symmetric(horizontal: 5.0),
-                    height: 10.0,
-                    width: currentPage == index ? 20.0 : 10.0,
-                    decoration: BoxDecoration(
-                      color: currentPage == index
-                          ? ColorPalette.lightAccent
-                          : ColorPalette.accent,
-                      borderRadius: BorderRadius.circular(5.0),
-                    ),
-                  );
-                }),
-              ),
-              SizedBox(
-                  height: screenHeight *
-                      0.05), // Adjust spacing based on screen height
-              CircularButton(
-                onPressed: isLastPage
-                    ? () {
-                        if (onLastPageNext != null) {
-                          onLastPageNext!();
-                        }
-                        if (onNavigateToWelcome != null) {
-                          onNavigateToWelcome!();
-                        }
-                      }
-                    : () {
-                        pageController.nextPage(
-                          duration: Duration(milliseconds: 300),
-                          curve: Curves.easeIn,
-                        );
-                      },
-                icon: Icons.arrow_forward,
-              ),
+              _buildImage(screenWidth, screenHeight),
+              SizedBox(height: screenHeight * 0.03),
+              _buildTitle(screenHeight),
+              SizedBox(height: screenHeight * 0.02),
+              _buildDescription(screenHeight),
+              SizedBox(height: screenHeight * 0.03),
+              _buildPageIndicators(),
+              SizedBox(height: screenHeight * 0.05),
+              _buildNavigationButton(),
             ],
           ),
         ),
-        Positioned(
-          top: screenHeight *
-              0.05, // Adjust the top position based on screen height
-          right: screenWidth *
-              0.05, // Adjust the right position based on screen width
-          child: GestureDetector(
-            onTap: onNavigateToWelcome,
-            child: Row(
-              children: [
-                Text(
-                  'Skip',
-                  style: TextStyle(
-                    fontSize: screenHeight *
-                        0.02, // Adjust font size based on screen height
-                    fontWeight: FontWeight.bold,
-                    color: ColorPalette.textPrimary,
-                  ),
-                ),
-                SizedBox(
-                    width: screenWidth *
-                        0.01), // Adjust space between text and arrows
-                Icon(
-                  Icons.double_arrow,
-                  size: screenHeight *
-                      0.02, // Adjust icon size based on screen height
-                  color: ColorPalette.textPrimary,
-                ),
-              ],
-            ),
-          ),
-        ),
+        _buildSkipButton(screenWidth, screenHeight),
       ],
+    );
+  }
+
+  Widget _buildImage(double screenWidth, double screenHeight) {
+    return SizedBox(
+      width: screenWidth * 0.5,
+      height: screenHeight * 0.3,
+      child: Image.asset(image),
+    );
+  }
+
+  Widget _buildTitle(double screenHeight) {
+    return Text(
+      title,
+      style: TextStyle(
+        fontSize: screenHeight * 0.03,
+        fontWeight: FontWeight.bold,
+      ),
+    );
+  }
+
+  Widget _buildDescription(double screenHeight) {
+    return Text(
+      description,
+      textAlign: TextAlign.center,
+      style: TextStyle(
+        fontSize: screenHeight * 0.02,
+      ),
+    );
+  }
+
+  Widget _buildPageIndicators() {
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: List.generate(totalPages, (index) {
+        return AnimatedContainer(
+          duration: Duration(milliseconds: 300),
+          margin: EdgeInsets.symmetric(horizontal: 5.0),
+          height: 10.0,
+          width: currentPage == index ? 20.0 : 10.0,
+          decoration: BoxDecoration(
+            color: currentPage == index
+                ? ColorPalette.lightAccent
+                : ColorPalette.accent,
+            borderRadius: BorderRadius.circular(5.0),
+          ),
+        );
+      }),
+    );
+  }
+
+  Widget _buildNavigationButton() {
+    return CircularButton(
+      onPressed: isLastPage
+          ? () {
+              if (onLastPageNext != null) {
+                onLastPageNext!();
+              }
+              if (onNavigateToWelcome != null) {
+                onNavigateToWelcome!();
+              }
+            }
+          : () {
+              pageController.nextPage(
+                duration: Duration(milliseconds: 300),
+                curve: Curves.easeIn,
+              );
+            },
+      icon: Icons.arrow_forward,
+    );
+  }
+
+  Widget _buildSkipButton(double screenWidth, double screenHeight) {
+    return Positioned(
+      top: screenHeight * 0.05,
+      right: screenWidth * 0.05,
+      child: GestureDetector(
+        onTap: onNavigateToWelcome,
+        child: Row(
+          children: [
+            Text(
+              'Skip',
+              style: TextStyle(
+                fontSize: screenHeight * 0.02,
+                fontWeight: FontWeight.bold,
+                color: ColorPalette.textPrimary,
+              ),
+            ),
+            SizedBox(width: screenWidth * 0.01),
+            Icon(
+              Icons.double_arrow,
+              size: screenHeight * 0.02,
+              color: ColorPalette.textPrimary,
+            ),
+          ],
+        ),
+      ),
     );
   }
 }
