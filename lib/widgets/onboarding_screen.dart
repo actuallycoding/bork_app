@@ -56,7 +56,7 @@ class OnboardingScreen extends StatelessWidget {
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: screenHeight * 0.02, // Adjust font size based on screen height
-                ),
+                ),  
               ),
               SizedBox(height: screenHeight * 0.03), // Adjust spacing based on screen height
               Row(
