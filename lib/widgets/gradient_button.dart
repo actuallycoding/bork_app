@@ -26,7 +26,7 @@ class GradientButton extends StatelessWidget {
         style: ElevatedButton.styleFrom(
           backgroundColor: Colors.transparent, // Make the button background transparent
           shadowColor: Colors.transparent, // Remove button shadow
-          padding: EdgeInset.symmetric(vertical: 12, horizontal: 16),
+          padding: EdgeInsets.symmetric(vertical: 12, horizontal: 16),
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(50)),
         ),
         onPressed: onPressed,
