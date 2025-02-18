@@ -1,5 +1,7 @@
 import 'package:bork_app/theme/app_content.dart';
+import 'package:bork_app/widgets/gradient_button.dart';
 import 'package:bork_app/widgets/animated_paw_prints.dart';
+import 'package:bork_app/theme/color_palette.dart';
 import 'package:flutter/material.dart';
 
 class WelcomePage extends StatelessWidget {
@@ -47,27 +49,27 @@ class WelcomePage extends StatelessWidget {
                   ),
                 ),
                 SizedBox(height: screenHeight * 0.03),
-                // First Button
-                ElevatedButton(
+                // First Button with Gradient
+                GradientButton(
+                  gradientColors: [ColorPalette.secondary, ColorPalette.primary],
                   onPressed: () {
                     // Add your onPressed code here!
-                    print('Login button pressed');
+                    print('Log In button pressed');
                   },
                   child: SizedBox(
                     width: screenWidth * 0.8,
                     child: Center(
                       child: Text(
-                        loginButtonText,
-                        style: TextStyle(
-                          fontSize: screenHeight * 0.02,
-                        ),
+                        'Log In',
+                        style: TextStyle(fontSize: screenHeight * 0.02), // Adjust font size based on screen height
                       ),
                     ),
                   ),
                 ),
                 SizedBox(height: screenHeight * 0.02),
-                // Second Button
-                ElevatedButton(
+                // Second Button with Gradient
+                GradientButton(
+                  gradientColors: [ColorPalette.secondary, ColorPalette.tertiary],
                   onPressed: () {
                     // Add your onPressed code here!
                     print('Sign Up button pressed');
@@ -76,10 +78,8 @@ class WelcomePage extends StatelessWidget {
                     width: screenWidth * 0.8,
                     child: Center(
                       child: Text(
-                        signUpButtonText,
-                        style: TextStyle(
-                          fontSize: screenHeight * 0.02,
-                        ),
+                        'Sign Up',
+                        style: TextStyle(fontSize: screenHeight * 0.02), // Adjust font size based on screen height
                       ),
                     ),
                   ),

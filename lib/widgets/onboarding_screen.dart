@@ -38,27 +38,37 @@ class OnboardingScreen extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               SizedBox(
-                width: screenWidth * 0.5, // Adjust width as a percentage of screen width
-                height: screenHeight * 0.3, // Adjust height as a percentage of screen height
+                width: screenWidth *
+                    0.5, // Adjust width as a percentage of screen width
+                height: screenHeight *
+                    0.3, // Adjust height as a percentage of screen height
                 child: Image.asset(image),
               ),
-              SizedBox(height: screenHeight * 0.03), // Adjust spacing based on screen height
+              SizedBox(
+                  height: screenHeight *
+                      0.03), // Adjust spacing based on screen height
               Text(
                 title,
                 style: TextStyle(
-                  fontSize: screenHeight * 0.03, // Adjust font size based on screen height
+                  fontSize: screenHeight *
+                      0.03, // Adjust font size based on screen height
                   fontWeight: FontWeight.bold,
                 ),
               ),
-              SizedBox(height: screenHeight * 0.02), // Adjust spacing based on screen height
+              SizedBox(
+                  height: screenHeight *
+                      0.02), // Adjust spacing based on screen height
               Text(
                 description,
                 textAlign: TextAlign.center,
                 style: TextStyle(
-                  fontSize: screenHeight * 0.02, // Adjust font size based on screen height
-                ),  
+                  fontSize: screenHeight *
+                      0.02, // Adjust font size based on screen height
+                ),
               ),
-              SizedBox(height: screenHeight * 0.03), // Adjust spacing based on screen height
+              SizedBox(
+                  height: screenHeight *
+                      0.03), // Adjust spacing based on screen height
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: List.generate(totalPages, (index) {
@@ -68,13 +78,17 @@ class OnboardingScreen extends StatelessWidget {
                     height: 10.0,
                     width: currentPage == index ? 20.0 : 10.0,
                     decoration: BoxDecoration(
-                      color: currentPage == index ? ColorPalette.secondary : ColorPalette.lightAccent,
+                      color: currentPage == index
+                          ? ColorPalette.lightAccent
+                          : ColorPalette.accent,
                       borderRadius: BorderRadius.circular(5.0),
                     ),
                   );
                 }),
               ),
-              SizedBox(height: screenHeight * 0.05), // Adjust spacing based on screen height
+              SizedBox(
+                  height: screenHeight *
+                      0.05), // Adjust spacing based on screen height
               CircularButton(
                 onPressed: isLastPage
                     ? () {
@@ -97,17 +111,33 @@ class OnboardingScreen extends StatelessWidget {
           ),
         ),
         Positioned(
-          top: screenHeight * 0.05, // Adjust the top position based on screen height
-          right: screenWidth * 0.05, // Adjust the right position based on screen width
+          top: screenHeight *
+              0.05, // Adjust the top position based on screen height
+          right: screenWidth *
+              0.05, // Adjust the right position based on screen width
           child: GestureDetector(
             onTap: onNavigateToWelcome,
-            child: Text(
-              'Skip',
-              style: TextStyle(
-                fontSize: screenHeight * 0.02, // Adjust font size based on screen height
-                fontWeight: FontWeight.bold,
-                color: ColorPalette.secondary,
-              ),
+            child: Row(
+              children: [
+                Text(
+                  'Skip',
+                  style: TextStyle(
+                    fontSize: screenHeight *
+                        0.02, // Adjust font size based on screen height
+                    fontWeight: FontWeight.bold,
+                    color: ColorPalette.textPrimary,
+                  ),
+                ),
+                SizedBox(
+                    width: screenWidth *
+                        0.01), // Adjust space between text and arrows
+                Icon(
+                  Icons.double_arrow,
+                  size: screenHeight *
+                      0.02, // Adjust icon size based on screen height
+                  color: ColorPalette.textPrimary,
+                ),
+              ],
             ),
           ),
         ),

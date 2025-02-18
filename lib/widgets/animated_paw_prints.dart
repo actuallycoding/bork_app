@@ -1,3 +1,4 @@
+import 'package:bork_app/theme/color_palette.dart';
 import 'package:flutter/material.dart';
 
 class AnimatedPawPrint extends StatefulWidget {
@@ -12,7 +13,7 @@ class AnimatedPawPrintState extends State<AnimatedPawPrint> with SingleTickerPro
   void initState() {
     super.initState();
     _controller = AnimationController(
-      duration: Duration(seconds: 2),
+      duration: Duration(seconds: 1),
       vsync: this,
     )..repeat(reverse: true);
   }
@@ -32,7 +33,7 @@ class AnimatedPawPrintState extends State<AnimatedPawPrint> with SingleTickerPro
       child: Icon(
         Icons.pets,
         size: screenHeight * 0.04, // Adjust icon size based on screen height
-        color: Colors.pinkAccent,
+        color: ColorPalette.pinkPaw, // Use the custom color from the theme
       ),
     );
   }
