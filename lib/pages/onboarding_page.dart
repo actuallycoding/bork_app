@@ -2,7 +2,7 @@ import 'package:bork_app/theme/app_content.dart';
 import 'package:flutter/material.dart';
 import '../app_state.dart'; // Import the AppState class
 import '../widgets/onboarding_screen.dart'; // Import the OnboardingScreen class
-import 'welcome_page.dart'; // Import the WelcomePage class
+import 'package:bork_app/pages/welcome_page.dart'; // Import the WelcomePage class
 
 class OnboardingPage extends StatefulWidget {
   @override
