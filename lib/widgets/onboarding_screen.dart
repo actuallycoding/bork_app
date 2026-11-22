@@ -11,7 +11,8 @@ class OnboardingScreen extends StatelessWidget {
   final int currentPage; // Current page index
   final int totalPages; // Total number of pages
   final VoidCallback? onLastPageNext; // Callback for the last page next button
-  final VoidCallback? onNavigateToWelcome; // Callback to navigate to the welcome screen
+  final VoidCallback?
+      onNavigateToWelcome; // Callback to navigate to the welcome screen
   final PageController pageController; // Controller for page navigation
 
   OnboardingScreen({
@@ -50,7 +51,7 @@ class OnboardingScreen extends StatelessWidget {
             ],
           ),
         ),
-        _buildSkipButton(screenWidth, screenHeight),
+        _buildSkipButton(context, screenWidth, screenHeight),
       ],
     );
   }
@@ -130,7 +131,11 @@ class OnboardingScreen extends StatelessWidget {
   }
 
   // Builds the skip button
-  Widget _buildSkipButton(double screenWidth, double screenHeight) {
+  Widget _buildSkipButton(
+    BuildContext context,
+    double screenWidth,
+    double screenHeight,
+  ) {
     return Positioned(
       top: screenHeight * 0.05,
       right: screenWidth * 0.05,
@@ -143,14 +148,14 @@ class OnboardingScreen extends StatelessWidget {
               style: TextStyle(
                 fontSize: screenHeight * 0.02,
                 fontWeight: FontWeight.bold,
-                color: ColorPalette.textPrimary,
+                color: Theme.of(context).colorScheme.onSurface,
               ),
             ),
             SizedBox(width: screenWidth * 0.01),
             Icon(
               Icons.double_arrow,
               size: screenHeight * 0.02,
-              color: ColorPalette.textPrimary,
+              color: Theme.of(context).colorScheme.onSurface,
             ),
           ],
         ),

@@ -1,5 +1,6 @@
 import 'package:bork_app/theme/app_content.dart';
 import 'package:bork_app/widgets/animated_paw_prints.dart';
+import 'package:bork_app/widgets/beach_background.dart';
 import 'package:flutter/material.dart';
 import 'package:logger/logger.dart';
 import 'package:bork_app/widgets/trendy_button.dart';
@@ -12,54 +13,57 @@ class WelcomePage extends StatelessWidget {
     final screenSize = MediaQuery.of(context).size;
 
     return Scaffold(
-      body: Center(
-        child: SingleChildScrollView(
-          child: Padding(
-            padding: const EdgeInsets.all(16.0),
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                SizedBox(
-                  width: screenSize.width * 0.5,
-                  height: screenSize.height * 0.3,
-                  child: Image.asset(iconRoundPath),
-                ),
-                SizedBox(height: screenSize.height * 0.03),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Text(
-                      welcomeTitle,
-                      style: TextStyle(
-                        fontSize: screenSize.height * 0.03,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    SizedBox(width: screenSize.width * 0.02),
-                    AnimatedPawPrint(),
-                  ],
-                ),
-                SizedBox(height: screenSize.height * 0.02),
-                Text(
-                  welcomeDescription,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: screenSize.height * 0.02,
+      backgroundColor: Colors.transparent,
+      body: BeachBackground(
+        child: Center(
+          child: SingleChildScrollView(
+            child: Padding(
+              padding: const EdgeInsets.all(16.0),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  SizedBox(
+                    width: screenSize.width * 0.5,
+                    height: screenSize.height * 0.3,
+                    child: Image.asset(iconRoundPath),
                   ),
-                ),
-                SizedBox(height: screenSize.height * 0.03),
-                TrendyButton(
-                  text: 'Log In',
-                  onPressed: () => logger.i('Log In button pressed'),
-                  isPrimary: true,
-                ),
-                SizedBox(height: screenSize.height * 0.02),
-                TrendyButton(
-                  text: 'Sign Up',
-                  onPressed: () => logger.i('Sign Up button pressed'),
-                  isPrimary: false,
-                ),
-              ],
+                  SizedBox(height: screenSize.height * 0.03),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Text(
+                        welcomeTitle,
+                        style: TextStyle(
+                          fontSize: screenSize.height * 0.03,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                      SizedBox(width: screenSize.width * 0.02),
+                      AnimatedPawPrint(),
+                    ],
+                  ),
+                  SizedBox(height: screenSize.height * 0.02),
+                  Text(
+                    welcomeDescription,
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontSize: screenSize.height * 0.02,
+                    ),
+                  ),
+                  SizedBox(height: screenSize.height * 0.03),
+                  TrendyButton(
+                    text: 'Log In',
+                    onPressed: () => logger.i('Log In button pressed'),
+                    isPrimary: true,
+                  ),
+                  SizedBox(height: screenSize.height * 0.02),
+                  TrendyButton(
+                    text: 'Sign Up',
+                    onPressed: () => logger.i('Sign Up button pressed'),
+                    isPrimary: false,
+                  ),
+                ],
+              ),
             ),
           ),
         ),

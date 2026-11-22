@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../app_state.dart'; // Import the AppState class
 import '../widgets/onboarding_screen.dart'; // Import the OnboardingScreen class
 import 'package:bork_app/pages/welcome_page.dart'; // Import the WelcomePage class
+import 'package:bork_app/widgets/beach_background.dart';
 
 class OnboardingPage extends StatefulWidget {
   @override
@@ -57,21 +58,24 @@ class OnboardingPageState extends State<OnboardingPage> {
     ];
 
     return Scaffold(
-      body: Column(
-        children: [
-          Expanded(
-            child: PageView(
-              controller: _pageController,
-              onPageChanged: (int page) {
-                setState(() {
-                  _currentPage = page;
-                });
-              },
-              children: onboardingScreens,
+      backgroundColor: Colors.transparent,
+      body: BeachBackground(
+        child: Column(
+          children: [
+            Expanded(
+              child: PageView(
+                controller: _pageController,
+                onPageChanged: (int page) {
+                  setState(() {
+                    _currentPage = page;
+                  });
+                },
+                children: onboardingScreens,
+              ),
             ),
-          ),
-          SizedBox(height: 20),
-        ],
+            SizedBox(height: 20),
+          ],
+        ),
       ),
     );
   }

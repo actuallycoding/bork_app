@@ -14,13 +14,26 @@ class TrendyButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final isDark = Theme.of(context).brightness == Brightness.dark;
+    final primaryColor =
+        isDark ? ColorPalette.secondary : ColorPalette.tertiary;
+    final secondaryColor =
+        isDark ? ColorPalette.darkSurface : ColorPalette.surface;
+    final secondaryTextColor =
+        isDark ? ColorPalette.secondary : ColorPalette.tertiary;
+
     return Container(
       width: double.infinity,
       padding: EdgeInsets.symmetric(vertical: 16),
       decoration: BoxDecoration(
-        color: isPrimary ? ColorPalette.primary : ColorPalette.buttonText,
+        color: isPrimary ? primaryColor : secondaryColor,
         borderRadius: BorderRadius.circular(25),
-        border: isPrimary ? null : Border.all(color: ColorPalette.primary, width: 2),
+        border: isPrimary
+            ? null
+            : Border.all(
+                color: isDark ? ColorPalette.secondary : ColorPalette.tertiary,
+                width: 2,
+              ),
       ),
       child: GestureDetector(
         onTap: onPressed,
@@ -30,7 +43,11 @@ class TrendyButton extends StatelessWidget {
             style: TextStyle(
               fontSize: 18,
               fontWeight: FontWeight.w600,
-              color: isPrimary ? ColorPalette.buttonText : ColorPalette.primary,
+              color: isPrimary
+                  ? (isDark
+                      ? ColorPalette.darkBackground
+                      : ColorPalette.buttonText)
+                  : secondaryTextColor,
             ),
           ),
         ),
