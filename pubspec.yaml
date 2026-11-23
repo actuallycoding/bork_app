@@ -30,6 +30,7 @@ flutter:
     - assets/icons/foreground.png
     - assets/images/bork-icon-round.png
     - assets/images/bork-logo.png
+    - assets/images/pup_run_frames/
 
 flutter_launcher_icons:
   image_path: "assets/icons/bork-icon.png"

@@ -4,6 +4,7 @@ import 'package:bork_app/widgets/beach_background.dart';
 import 'package:flutter/material.dart';
 import 'package:logger/logger.dart';
 import 'package:bork_app/widgets/trendy_button.dart';
+import 'package:bork_app/pages/signup_page.dart';
 
 class WelcomePage extends StatelessWidget {
   static final Logger logger = Logger();
@@ -59,7 +60,13 @@ class WelcomePage extends StatelessWidget {
                   SizedBox(height: screenSize.height * 0.02),
                   TrendyButton(
                     text: 'Sign Up',
-                    onPressed: () => logger.i('Sign Up button pressed'),
+                    onPressed: () {
+                      Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (context) => const SignupPage(),
+                        ),
+                      );
+                    },
                     isPrimary: false,
                   ),
                 ],
