@@ -36,8 +36,9 @@ class _SignupPageState extends State<SignupPage> {
 
   @override
   Widget build(BuildContext context) {
-    final imageSize =
-        (MediaQuery.sizeOf(context).width * 0.4).clamp(128.0, 180.0).toDouble();
+    final imageSize = PomeranianRunCycle.sizeForScreenWidth(
+      MediaQuery.sizeOf(context).width,
+    );
 
     return Scaffold(
       backgroundColor: Colors.transparent,

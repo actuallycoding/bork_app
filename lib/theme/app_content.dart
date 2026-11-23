@@ -13,5 +13,5 @@ const String loginButtonText='Log In';
 const String signUpButtonText='Sign Up';
 
 // Image paths
-const String iconRoundPath = 'assets/images/bork-icon-round.png';
+const String iconRoundPath = 'assets/images/icon_round.png';
 const String logoPath = 'assets/images/bork-logo.png';

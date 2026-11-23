@@ -8,6 +8,9 @@ class PomeranianRunCycle extends StatefulWidget {
     super.key,
   });
 
+  static double sizeForScreenWidth(double width) =>
+      (width * 0.4).clamp(128.0, 180.0).toDouble();
+
   final double size;
 
   @override

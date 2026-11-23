@@ -25,7 +25,6 @@ class OnboardingPageState extends State<OnboardingPage> {
   Widget build(BuildContext context) {
     List<OnboardingScreen> onboardingScreens = [
       OnboardingScreen(
-        image: iconRoundPath,
         title: onboardingTitle,
         description: onboardingDescription,
         currentPage: _currentPage,
@@ -34,7 +33,6 @@ class OnboardingPageState extends State<OnboardingPage> {
         pageController: _pageController,
       ),
       OnboardingScreen(
-        image: iconRoundPath,
         title: onboardingTitle2,
         description: onboardingDescription2,
         currentPage: _currentPage,
@@ -43,7 +41,6 @@ class OnboardingPageState extends State<OnboardingPage> {
         pageController: _pageController,
       ),
       OnboardingScreen(
-        image: iconRoundPath,
         title: onboardingTitle3,
         description: onboardingDescription3,
         isLastPage: true,

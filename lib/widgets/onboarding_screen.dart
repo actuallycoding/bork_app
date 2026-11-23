@@ -1,10 +1,10 @@
 import 'package:bork_app/theme/color_palette.dart';
+import 'package:bork_app/widgets/pomeranian_run_cycle.dart';
 import 'package:flutter/material.dart';
 import '../widgets/circular_button.dart'; // Import the CircularButton class
 
 // A screen widget for onboarding with multiple pages
 class OnboardingScreen extends StatelessWidget {
-  final String image; // Image path for the onboarding screen
   final String title; // Title text
   final String description; // Description text
   final bool isLastPage; // Indicates if this is the last page
@@ -16,7 +16,6 @@ class OnboardingScreen extends StatelessWidget {
   final PageController pageController; // Controller for page navigation
 
   OnboardingScreen({
-    required this.image,
     required this.title,
     required this.description,
     this.isLastPage = false,
@@ -39,7 +38,7 @@ class OnboardingScreen extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              _buildImage(screenWidth, screenHeight),
+              _buildImage(screenWidth),
               SizedBox(height: screenHeight * 0.03),
               _buildTitle(screenHeight),
               SizedBox(height: screenHeight * 0.02),
@@ -57,11 +56,9 @@ class OnboardingScreen extends StatelessWidget {
   }
 
   // Builds the image widget
-  Widget _buildImage(double screenWidth, double screenHeight) {
-    return SizedBox(
-      width: screenWidth * 0.5,
-      height: screenHeight * 0.3,
-      child: Image.asset(image),
+  Widget _buildImage(double screenWidth) {
+    return PomeranianRunCycle(
+      size: PomeranianRunCycle.sizeForScreenWidth(screenWidth),
     );
   }
 

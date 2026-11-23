@@ -1,6 +1,7 @@
 import 'package:bork_app/theme/app_content.dart';
 import 'package:bork_app/widgets/animated_paw_prints.dart';
 import 'package:bork_app/widgets/beach_background.dart';
+import 'package:bork_app/widgets/pomeranian_run_cycle.dart';
 import 'package:flutter/material.dart';
 import 'package:logger/logger.dart';
 import 'package:bork_app/widgets/trendy_button.dart';
@@ -23,10 +24,10 @@ class WelcomePage extends StatelessWidget {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  SizedBox(
-                    width: screenSize.width * 0.5,
-                    height: screenSize.height * 0.3,
-                    child: Image.asset(iconRoundPath),
+                  PomeranianRunCycle(
+                    size: PomeranianRunCycle.sizeForScreenWidth(
+                      screenSize.width,
+                    ),
                   ),
                   SizedBox(height: screenSize.height * 0.03),
                   Row(

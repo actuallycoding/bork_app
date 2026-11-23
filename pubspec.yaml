@@ -25,17 +25,17 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - assets/icons/bork-icon.png
+    - assets/icons/icon_square.png
     - assets/icons/background.png
     - assets/icons/foreground.png
-    - assets/images/bork-icon-round.png
+    - assets/images/icon_round.png
     - assets/images/bork-logo.png
     - assets/images/pup_run_frames/
 
 flutter_launcher_icons:
-  image_path: "assets/icons/bork-icon.png"
+  image_path: "assets/icons/icon_square.png"
   android: true
   ios: true
   remove_alpha_ios: true
   adaptive_icon_background: "#008DDA"
-  adaptive_icon_foreground: "assets/icons/bork-icon.png"
+  adaptive_icon_foreground: "assets/icons/icon_square.png"

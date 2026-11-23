@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'loading_indicator.dart';
 import '../theme/app_content.dart';
 import 'beach_background.dart';
+import 'pomeranian_run_cycle.dart';
 
 // A screen widget that displays a loading indicator
 class LoadingScreen extends StatelessWidget {
@@ -16,7 +17,11 @@ class LoadingScreen extends StatelessWidget {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Image.asset(iconRoundPath), // Display the round icon
+                  PomeranianRunCycle(
+                    size: PomeranianRunCycle.sizeForScreenWidth(
+                      MediaQuery.sizeOf(context).width,
+                    ),
+                  ),
                   Image.asset(logoPath), // Display the logo
                 ],
               ),
