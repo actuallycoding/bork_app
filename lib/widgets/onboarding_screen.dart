@@ -1,160 +1,113 @@
+import 'package:bork_app/theme/app_dimensions.dart';
 import 'package:bork_app/theme/color_palette.dart';
+import 'package:bork_app/widgets/circular_button.dart';
+import 'package:bork_app/widgets/pomeranian_run_cycle.dart';
 import 'package:flutter/material.dart';
-import '../widgets/circular_button.dart'; // Import the CircularButton class
 
-// A screen widget for onboarding with multiple pages
 class OnboardingScreen extends StatelessWidget {
-  final String image; // Image path for the onboarding screen
-  final String title; // Title text
-  final String description; // Description text
-  final bool isLastPage; // Indicates if this is the last page
-  final int currentPage; // Current page index
-  final int totalPages; // Total number of pages
-  final VoidCallback? onLastPageNext; // Callback for the last page next button
-  final VoidCallback? onNavigateToWelcome; // Callback to navigate to the welcome screen
-  final PageController pageController; // Controller for page navigation
-
-  OnboardingScreen({
-    required this.image,
+  const OnboardingScreen({
+    super.key,
     required this.title,
     required this.description,
     this.isLastPage = false,
     required this.currentPage,
     required this.totalPages,
-    this.onLastPageNext,
-    this.onNavigateToWelcome,
+    required this.onComplete,
     required this.pageController,
   });
 
+  final String title;
+  final String description;
+  final bool isLastPage;
+  final int currentPage;
+  final int totalPages;
+  final VoidCallback onComplete;
+  final PageController pageController;
+
   @override
   Widget build(BuildContext context) {
-    final screenWidth = MediaQuery.of(context).size.width;
-    final screenHeight = MediaQuery.of(context).size.height;
+    final screenWidth = MediaQuery.sizeOf(context).width;
 
     return Stack(
       children: [
-        Padding(
-          padding: const EdgeInsets.all(16.0),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              _buildImage(screenWidth, screenHeight),
-              SizedBox(height: screenHeight * 0.03),
-              _buildTitle(screenHeight),
-              SizedBox(height: screenHeight * 0.02),
-              _buildDescription(screenHeight),
-              SizedBox(height: screenHeight * 0.03),
-              _buildPageIndicators(),
-              SizedBox(height: screenHeight * 0.05),
-              _buildNavigationButton(),
-            ],
+        Center(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.all(AppDimensions.spacingL),
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(
+                maxWidth: AppDimensions.formMaxWidth,
+              ),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  PomeranianRunCycle(
+                    size: PomeranianRunCycle.sizeForScreenWidth(screenWidth),
+                  ),
+                  const SizedBox(height: AppDimensions.spacingXL),
+                  Text(
+                    title,
+                    textAlign: TextAlign.center,
+                    style: Theme.of(context).textTheme.headlineMedium,
+                  ),
+                  const SizedBox(height: AppDimensions.spacingM),
+                  Text(
+                    description,
+                    textAlign: TextAlign.center,
+                    style: Theme.of(context).textTheme.bodyLarge,
+                  ),
+                  const SizedBox(height: AppDimensions.spacingXL),
+                  _buildPageIndicators(),
+                  const SizedBox(height: AppDimensions.spacingXXL),
+                  _buildNavigationButton(),
+                ],
+              ),
+            ),
           ),
         ),
-        _buildSkipButton(screenWidth, screenHeight),
       ],
     );
   }
 
-  // Builds the image widget
-  Widget _buildImage(double screenWidth, double screenHeight) {
-    return SizedBox(
-      width: screenWidth * 0.5,
-      height: screenHeight * 0.3,
-      child: Image.asset(image),
-    );
-  }
-
-  // Builds the title widget
-  Widget _buildTitle(double screenHeight) {
-    return Text(
-      title,
-      style: TextStyle(
-        fontSize: screenHeight * 0.03,
-        fontWeight: FontWeight.bold,
-      ),
-    );
-  }
-
-  // Builds the description widget
-  Widget _buildDescription(double screenHeight) {
-    return Text(
-      description,
-      textAlign: TextAlign.center,
-      style: TextStyle(
-        fontSize: screenHeight * 0.02,
-      ),
-    );
-  }
-
-  // Builds the page indicators
   Widget _buildPageIndicators() {
-    return Row(
-      mainAxisAlignment: MainAxisAlignment.center,
-      children: List.generate(totalPages, (index) {
-        return AnimatedContainer(
-          duration: Duration(milliseconds: 300),
-          margin: EdgeInsets.symmetric(horizontal: 5.0),
-          height: 10.0,
-          width: currentPage == index ? 20.0 : 10.0,
-          decoration: BoxDecoration(
-            color: currentPage == index
-                ? ColorPalette.lightAccent
-                : ColorPalette.accent,
-            borderRadius: BorderRadius.circular(5.0),
-          ),
-        );
-      }),
+    return Semantics(
+      label: 'Page ${currentPage + 1} of $totalPages',
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: List.generate(totalPages, (index) {
+          return ExcludeSemantics(
+            child: AnimatedContainer(
+              duration: const Duration(milliseconds: 300),
+              margin: const EdgeInsets.symmetric(
+                horizontal: AppDimensions.spacingXS,
+              ),
+              height: AppDimensions.spacingS,
+              width: currentPage == index
+                  ? AppDimensions.spacingL + AppDimensions.spacingS
+                  : AppDimensions.spacingS,
+              decoration: BoxDecoration(
+                color: currentPage == index
+                    ? ColorPalette.lightAccent
+                    : ColorPalette.accent,
+                borderRadius: BorderRadius.circular(AppDimensions.radiusSmall),
+              ),
+            ),
+          );
+        }),
+      ),
     );
   }
 
-  // Builds the navigation button
   Widget _buildNavigationButton() {
     return CircularButton(
       onPressed: isLastPage
-          ? () {
-              if (onLastPageNext != null) {
-                onLastPageNext!();
-              }
-              if (onNavigateToWelcome != null) {
-                onNavigateToWelcome!();
-              }
-            }
+          ? onComplete
           : () {
               pageController.nextPage(
-                duration: Duration(milliseconds: 300),
+                duration: const Duration(milliseconds: 300),
                 curve: Curves.easeIn,
               );
             },
       icon: Icons.arrow_forward,
-    );
-  }
-
-  // Builds the skip button
-  Widget _buildSkipButton(double screenWidth, double screenHeight) {
-    return Positioned(
-      top: screenHeight * 0.05,
-      right: screenWidth * 0.05,
-      child: GestureDetector(
-        onTap: onNavigateToWelcome,
-        child: Row(
-          children: [
-            Text(
-              'Skip',
-              style: TextStyle(
-                fontSize: screenHeight * 0.02,
-                fontWeight: FontWeight.bold,
-                color: ColorPalette.textPrimary,
-              ),
-            ),
-            SizedBox(width: screenWidth * 0.01),
-            Icon(
-              Icons.double_arrow,
-              size: screenHeight * 0.02,
-              color: ColorPalette.textPrimary,
-            ),
-          ],
-        ),
-      ),
     );
   }
 }

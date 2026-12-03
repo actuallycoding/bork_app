@@ -1,108 +1,198 @@
 import 'package:flutter/material.dart';
+
+import 'app_dimensions.dart';
 import 'color_palette.dart';
 
-// A class that defines the app's theme data
 class AppTheme {
-  // Light Theme
-  static ThemeData lightTheme = ThemeData.light().copyWith(
-    // Color Scheme
-    colorScheme: ColorScheme.light(
-        primary: ColorPalette.primary,
-        secondary: ColorPalette.secondary,
-        surface: ColorPalette.background,
-        onPrimary: ColorPalette.buttonText,
-        onSecondary: ColorPalette.textPrimary,
-        onSurface: ColorPalette.textPrimary),
+  const AppTheme._();
 
-    // Scaffold background color
-    scaffoldBackgroundColor: ColorPalette.background,
+  static final ThemeData lightTheme = _buildTheme(false);
+  static final ThemeData darkTheme = _buildTheme(true);
 
-    // Text themes
-    textTheme: TextTheme(
-      bodyLarge: TextStyle(color: ColorPalette.textPrimary, fontSize: 16), // Bark Brown
-      bodyMedium: TextStyle(color: ColorPalette.textSecondary, fontSize: 14), // Bark Brown
-      headlineLarge: TextStyle(color: ColorPalette.textPrimary, fontSize: 32, fontWeight: FontWeight.bold), // Bark Brown
-      headlineMedium: TextStyle(color: ColorPalette.textPrimary, fontSize: 28), // Bark Brown
-      labelLarge: TextStyle(color: ColorPalette.buttonText, fontSize: 16, fontWeight: FontWeight.bold), // Woof White
-    ),
+  static ThemeData _buildTheme(bool isDark) {
+    final baseTheme = isDark ? ThemeData.dark() : ThemeData.light();
 
-    // Button Theme
-    buttonTheme: ButtonThemeData(
-      buttonColor: ColorPalette.primary, // Paw-sitive Orange
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(8),
+    final background =
+        isDark ? ColorPalette.darkBackground : ColorPalette.background;
+
+    final surface = isDark ? ColorPalette.darkSurface : ColorPalette.surface;
+
+    final textPrimary =
+        isDark ? ColorPalette.darkTextPrimary : ColorPalette.textPrimary;
+
+    final textSecondary =
+        isDark ? ColorPalette.darkTextSecondary : ColorPalette.textSecondary;
+
+    final primary = isDark ? ColorPalette.darkPrimary : ColorPalette.tertiary;
+
+    final onPrimary =
+        isDark ? ColorPalette.darkBackground : ColorPalette.buttonText;
+
+    final colorScheme = baseTheme.colorScheme.copyWith(
+      primary: primary,
+      secondary: ColorPalette.secondary,
+      tertiary: ColorPalette.primary,
+      surface: surface,
+      onPrimary: onPrimary,
+      onSecondary:
+          isDark ? ColorPalette.darkBackground : ColorPalette.textPrimary,
+      onSurface: textPrimary,
+    );
+
+    final buttonShape = RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(
+        AppDimensions.radiusLarge,
       ),
-    ),
+    );
 
-    // ElevatedButton Theme
-    elevatedButtonTheme: ElevatedButtonThemeData(
-      style: ElevatedButton.styleFrom(
-        backgroundColor: ColorPalette.primary, // Paw-sitive Orange
-        foregroundColor: ColorPalette.buttonText, // Woof White
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-        padding: EdgeInsets.symmetric(vertical: 12, horizontal: 16),
+    const buttonPadding = EdgeInsets.symmetric(
+      vertical: AppDimensions.spacingM,
+      horizontal: AppDimensions.spacingL,
+    );
+
+    const buttonTextStyle = TextStyle(
+      fontSize: 17,
+      fontWeight: FontWeight.w600,
+    );
+
+    return baseTheme.copyWith(
+      colorScheme: colorScheme,
+      scaffoldBackgroundColor: background,
+
+      // Typography
+      textTheme: baseTheme.textTheme.copyWith(
+        bodyLarge: TextStyle(
+          color: textPrimary,
+          fontSize: 16,
+        ),
+        bodyMedium: TextStyle(
+          color: textSecondary,
+          fontSize: 14,
+        ),
+        headlineLarge: TextStyle(
+          color: textPrimary,
+          fontSize: 32,
+          fontWeight: FontWeight.bold,
+        ),
+        headlineMedium: TextStyle(
+          color: textPrimary,
+          fontSize: 28,
+          fontWeight: FontWeight.w700,
+        ),
+        labelLarge: TextStyle(
+          color: textPrimary,
+          fontSize: 17,
+          fontWeight: FontWeight.w600,
+        ),
+        labelMedium: TextStyle(
+          color: textPrimary,
+          fontSize: 12,
+          fontWeight: FontWeight.w700,
+        ),
       ),
-    ),
 
-    // Icon Theme (if any icons need to follow the color scheme)
-    iconTheme: IconThemeData(color: ColorPalette.textPrimary), // Bark Brown
-  );
-
-  // Dark Theme (if you plan to add dark mode support)
-  static ThemeData darkTheme = ThemeData.dark().copyWith(
-    colorScheme: ColorScheme.dark(
-        primary: ColorPalette.primary,
-        secondary: ColorPalette.secondary,
-        surface: ColorPalette.surface,
-        onPrimary: ColorPalette.buttonText,
-        onSecondary: ColorPalette.textPrimary,
-        onSurface: ColorPalette.textPrimary),
-
-    // Scaffold background color
-    scaffoldBackgroundColor: ColorPalette.surface,
-
-    // Text themes for dark mode
-    textTheme: TextTheme(
-      bodyLarge: TextStyle(color: ColorPalette.textPrimary, fontSize: 16), // Bark Brown
-      bodyMedium: TextStyle(color: ColorPalette.textSecondary, fontSize: 14), // Bark Brown
-      headlineLarge: TextStyle(color: ColorPalette.textPrimary, fontSize: 32, fontWeight: FontWeight.bold), // Bark Brown
-      headlineMedium: TextStyle(color: ColorPalette.textPrimary, fontSize: 28), // Bark Brown
-      labelLarge: TextStyle(color: ColorPalette.buttonText, fontSize: 16, fontWeight: FontWeight.bold), // Woof White
-    ),
-
-    // ElevatedButton Theme for dark mode
-    elevatedButtonTheme: ElevatedButtonThemeData(
-      style: ElevatedButton.styleFrom(
-        backgroundColor: ColorPalette.primary,
-        foregroundColor: ColorPalette.buttonText,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-        padding: EdgeInsets.symmetric(vertical: 12, horizontal: 16),
+      // Primary buttons
+      elevatedButtonTheme: ElevatedButtonThemeData(
+        style: ElevatedButton.styleFrom(
+          backgroundColor: primary,
+          foregroundColor: onPrimary,
+          minimumSize: const Size(
+            0,
+            AppDimensions.buttonHeight,
+          ),
+          padding: buttonPadding,
+          shape: buttonShape,
+          textStyle: buttonTextStyle,
+        ),
       ),
-    ),
 
-    iconTheme: IconThemeData(color: ColorPalette.textPrimary), // Bark Brown
-  );
+      // Secondary buttons
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: primary,
+          minimumSize: const Size(
+            0,
+            AppDimensions.buttonHeight,
+          ),
+          padding: buttonPadding,
+          shape: buttonShape,
+          textStyle: buttonTextStyle,
+          side: BorderSide(
+            color: primary,
+            width: AppDimensions.borderWidth,
+          ),
+        ),
+      ),
 
-  // Custom Button Styles with Linear Gradient
-  static final ButtonStyle primaryButtonStyle = ButtonStyle(
-    padding: WidgetStateProperty.all(EdgeInsets.symmetric(vertical: 12, horizontal: 16)),
-    shape: WidgetStateProperty.all(RoundedRectangleBorder(borderRadius: BorderRadius.circular(8))),
-    backgroundColor: WidgetStateProperty.resolveWith<Color>(
-      (Set<WidgetState> states) {
-        return Colors.transparent; // Gradient to be added using decoration
-      },
-    ),
-    foregroundColor: WidgetStateProperty.all(ColorPalette.buttonText), // Woof White
-  );
+      // Text actions
+      textButtonTheme: TextButtonThemeData(
+        style: TextButton.styleFrom(
+          foregroundColor: primary,
+          textStyle: buttonTextStyle,
+        ),
+      ),
 
-  static final ButtonStyle secondaryButtonStyle = ButtonStyle(
-    padding: WidgetStateProperty.all(EdgeInsets.symmetric(vertical: 12, horizontal: 16)),
-    shape: WidgetStateProperty.all(RoundedRectangleBorder(borderRadius: BorderRadius.circular(8))),
-    backgroundColor: WidgetStateProperty.resolveWith<Color>(
-      (Set<WidgetState> states) {
-        return Colors.transparent; // Gradient to be added using decoration
-      },
-    ),
-    foregroundColor: WidgetStateProperty.all(ColorPalette.buttonText), // Woof White
-  );
+      // Icon actions
+      iconButtonTheme: IconButtonThemeData(
+        style: IconButton.styleFrom(
+          foregroundColor: primary,
+        ),
+      ),
+
+      // Text input fields
+      inputDecorationTheme: InputDecorationTheme(
+        filled: true,
+        fillColor: surface,
+        border: _inputBorder(Colors.transparent),
+        enabledBorder: _inputBorder(
+          ColorPalette.accent,
+        ),
+        focusedBorder: _inputBorder(
+          primary,
+          width: AppDimensions.focusedBorderWidth,
+        ),
+        errorBorder: _inputBorder(
+          colorScheme.error,
+        ),
+        focusedErrorBorder: _inputBorder(
+          colorScheme.error,
+          width: AppDimensions.focusedBorderWidth,
+        ),
+        disabledBorder: _inputBorder(
+          colorScheme.onSurface.withValues(alpha: 0.12),
+        ),
+        labelStyle: TextStyle(
+          color: textSecondary,
+        ),
+        hintStyle: TextStyle(
+          color: textSecondary,
+        ),
+      ),
+
+      // Icons
+      iconTheme: IconThemeData(
+        color: textPrimary,
+      ),
+
+      // Loading indicators
+      progressIndicatorTheme: ProgressIndicatorThemeData(
+        color: primary,
+      ),
+    );
+  }
+
+  static OutlineInputBorder _inputBorder(
+    Color color, {
+    double width = AppDimensions.borderWidth,
+  }) {
+    return OutlineInputBorder(
+      borderRadius: BorderRadius.circular(
+        AppDimensions.radiusLarge,
+      ),
+      borderSide: BorderSide(
+        color: color,
+        width: width,
+      ),
+    );
+  }
 }

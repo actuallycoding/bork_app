@@ -1,31 +1,42 @@
 import 'package:flutter/material.dart';
 
-// A class that defines the color palette for the app
 class ColorPalette {
-  // Primary and Secondary Colors
-  static const Color primary = Color(0xFFFFA726); // Paw-sitive Orange
-  static const Color secondary = Color(0xFFFFD180); // Peach Orange
-  static const Color tertiary = Color(0xFFF7B327); // Golden Orange
-  // Light Colors for Backgrounds or Light Highlights
-  static const Color lightBackground = Color(0xFFFFFFFF); // Woof White
-  static const Color lightAccent = Color(0xFF81C784); // Happy Green
+  static const Color primary = Color(0xFF008DDA);
+  static const Color secondary = Color(0xFF41C9E2);
+  static const Color tertiary = Color(0xFF0074AC);
 
-  // Accent Colors for Buttons, Highlights, etc.
-  static const Color accent = Color(0xFFB8DDCE); // Light Mint
-  static const Color strongAccent = Color(0xFFFFCC82); // Light Orange
+  static const Color lightBackground = Color(0xFFFFFFFF);
+  static const Color lightAccent = primary;
+  static const Color accent = Color(0xFFACE2E1);
+  static const Color strongAccent = secondary;
 
-  // Background and Surface Colors
-  static const Color background = Color(0xFFF1E9D3); // Light Creamy Beige
-  static const Color surface = Color(0xFFE57373); // Red (for action buttons or important elements)
+  static const Color background = Color(0xFFF7EEDD);
+  static const Color surface = Color(0xFFFFFCF5);
 
-  // Additional colors for visual variety or highlights
-  static const Color buttonText = Color(0xFFFFFFFF); // White (for button text)
-  static const Color textPrimary = Color(0xFF795548); // Bark Brown
-  static const Color textSecondary = Color(0xFF757575); // Lighter Text (Secondary)
+  static const Color buttonText = Color(0xFFFFFFFF);
+  static const Color textPrimary = Color(0xFF173B4A);
+  static const Color textSecondary = Color(0xFF526B73);
 
-  static const Color warning = Color(0xFFE57373); // Red for warnings
-  static const Color success = Color(0xFF81C784); // Happy Green for success messages
+  // Dark theme
+  static const Color darkBackground = Color(0xFF142238);
+  static const Color darkSurface = Color(0xFF20364D);
+  static const Color darkTextPrimary = Color(0xFFF4E7CF);
+  static const Color darkTextSecondary = Color(0xFFA5B9CB);
+  static const Color darkPrimary = Color(0xFF78C9D1);
 
-  // New Color for Pink Paw
-  static const Color pinkPaw = Color(0xFFFFC0CB); // Pink Paw
+  // Beach background gradients
+  static const Color beachDayBottom = Color(0xFFF0F7ED);
+  static const Color beachNightBottom = darkSurface;
+
+  // Nighttime waves
+  static const Color nightWaveBack = Color(0xFF244C65);
+  static const Color nightWaveFront = Color(0xFF36748B);
+
+  // Celestial colours
+  static const Color sunlight = Color(0xFFEAC88A);
+  static const Color moonlight = Color(0xFFF4E7CF);
+
+  static const Color warning = Color(0xFFD39A45);
+  static const Color success = Color(0xFF398A7A);
+  static const Color pawAccent = secondary;
 }

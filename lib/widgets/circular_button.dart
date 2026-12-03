@@ -1,4 +1,4 @@
-import 'package:bork_app/theme/color_palette.dart'; 
+import 'package:bork_app/theme/color_palette.dart';
 import 'package:flutter/material.dart';
 
 // A custom circular button widget with gradient background
@@ -12,7 +12,10 @@ class CircularButton extends StatelessWidget {
     required this.onPressed,
     required this.icon,
     this.iconColor = Colors.white,
-    this.gradientColors = const [ColorPalette.primary, ColorPalette.secondary], // Default gradient colors
+    this.gradientColors = const [
+      ColorPalette.primary,
+      ColorPalette.tertiary
+    ], // Default gradient colors
   });
 
   @override
