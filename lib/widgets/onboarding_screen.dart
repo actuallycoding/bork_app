@@ -1,4 +1,3 @@
-import 'package:bork_app/theme/app_content.dart';
 import 'package:bork_app/theme/app_dimensions.dart';
 import 'package:bork_app/theme/color_palette.dart';
 import 'package:bork_app/widgets/circular_button.dart';
@@ -13,7 +12,7 @@ class OnboardingScreen extends StatelessWidget {
     this.isLastPage = false,
     required this.currentPage,
     required this.totalPages,
-    required this.onNavigateToWelcome,
+    required this.onComplete,
     required this.pageController,
   });
 
@@ -22,7 +21,7 @@ class OnboardingScreen extends StatelessWidget {
   final bool isLastPage;
   final int currentPage;
   final int totalPages;
-  final VoidCallback onNavigateToWelcome;
+  final VoidCallback onComplete;
   final PageController pageController;
 
   @override
@@ -65,15 +64,6 @@ class OnboardingScreen extends StatelessWidget {
             ),
           ),
         ),
-        Positioned(
-          top: MediaQuery.paddingOf(context).top + AppDimensions.spacingS,
-          right: AppDimensions.spacingL,
-          child: TextButton.icon(
-            onPressed: onNavigateToWelcome,
-            icon: const Icon(Icons.double_arrow),
-            label: const Text(skipButtonText),
-          ),
-        ),
       ],
     );
   }
@@ -110,7 +100,7 @@ class OnboardingScreen extends StatelessWidget {
   Widget _buildNavigationButton() {
     return CircularButton(
       onPressed: isLastPage
-          ? onNavigateToWelcome
+          ? onComplete
           : () {
               pageController.nextPage(
                 duration: const Duration(milliseconds: 300),

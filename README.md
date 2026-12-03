@@ -63,7 +63,7 @@ component mapping is:
 | --- | --- |
 | `ElevatedButtonTheme` | Primary actions |
 | `OutlinedButtonTheme` | Secondary actions |
-| `TextButtonTheme` | Less prominent actions, such as Skip or Forgot Password |
+| `TextButtonTheme` | Less prominent actions, such as Forgot Password |
 | `IconButtonTheme` | Icon-based actions, such as Back |
 
 Pages should specify button behavior and content, while shared themes provide

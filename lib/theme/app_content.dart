@@ -17,7 +17,6 @@ const String welcomeDescription =
     'Bork is the app for finding dog playdates and companionship. ';
 const String loginButtonText = 'Log In';
 const String signUpButtonText = 'Sign Up';
-const String skipButtonText = 'Skip';
 
 // Signup – Pup profile
 const String pupNameStepLabel = 'PUP PROFILE  ·  01';

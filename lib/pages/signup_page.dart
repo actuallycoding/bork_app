@@ -22,7 +22,9 @@ class _SignupPageState extends State<SignupPage> {
   @override
   void initState() {
     super.initState();
-    _restoreDraft();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _restoreDraft();
+    });
   }
 
   @override

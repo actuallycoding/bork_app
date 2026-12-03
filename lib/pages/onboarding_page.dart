@@ -20,7 +20,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
   final PageController _pageController = PageController();
   int _currentPage = 0;
 
-  Future<void> _navigateToWelcome() async {
+  Future<void> _completeOnboarding() async {
     try {
       await AppState().markOnboardingComplete();
     } catch (_) {
@@ -57,7 +57,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
         description: onboardingDescription,
         currentPage: _currentPage,
         totalPages: _totalPages,
-        onNavigateToWelcome: _navigateToWelcome,
+        onComplete: _completeOnboarding,
         pageController: _pageController,
       ),
       OnboardingScreen(
@@ -65,7 +65,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
         description: onboardingDescription2,
         currentPage: _currentPage,
         totalPages: _totalPages,
-        onNavigateToWelcome: _navigateToWelcome,
+        onComplete: _completeOnboarding,
         pageController: _pageController,
       ),
       OnboardingScreen(
@@ -74,7 +74,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
         isLastPage: true,
         currentPage: _currentPage,
         totalPages: _totalPages,
-        onNavigateToWelcome: _navigateToWelcome,
+        onComplete: _completeOnboarding,
         pageController: _pageController,
       ),
     ];
