@@ -1,10 +1,14 @@
 import 'package:flutter/material.dart';
+
 import '../theme/color_palette.dart';
 
 class BeachBackground extends StatelessWidget {
   final Widget child;
 
-  const BeachBackground({required this.child});
+  const BeachBackground({
+    super.key,
+    required this.child,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -16,13 +20,33 @@ class BeachBackground extends StatelessWidget {
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
           colors: isDark
-              ? [ColorPalette.darkBackground, Color(0xFF173B46)]
-              : [ColorPalette.background, Color(0xFFF0F7ED)],
+              ? [
+                  ColorPalette.darkBackground,
+                  ColorPalette.beachNightBottom,
+                ]
+              : [
+                  ColorPalette.background,
+                  ColorPalette.beachDayBottom,
+                ],
         ),
       ),
       child: Stack(
         fit: StackFit.expand,
         children: [
+          // Sun or moon
+          Positioned(
+            top: MediaQuery.paddingOf(context).top + 24,
+            right: 24,
+            width: 88,
+            height: 88,
+            child: IgnorePointer(
+              child: CustomPaint(
+                painter: _CelestialPainter(isDark: isDark),
+              ),
+            ),
+          ),
+
+          // Beach waves
           Positioned(
             left: 0,
             right: 0,
@@ -34,6 +58,8 @@ class BeachBackground extends StatelessWidget {
               ),
             ),
           ),
+
+          // Page content
           child,
         ],
       ),
@@ -41,20 +67,119 @@ class BeachBackground extends StatelessWidget {
   }
 }
 
+class _CelestialPainter extends CustomPainter {
+  final bool isDark;
+
+  const _CelestialPainter({
+    required this.isDark,
+  });
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final center = Offset(
+      size.width / 2,
+      size.height / 2,
+    );
+
+    final radius = size.shortestSide * 0.26;
+
+    if (isDark) {
+      _drawMoon(canvas, center, radius);
+    } else {
+      _drawSun(canvas, center, radius);
+    }
+  }
+
+  void _drawSun(
+    Canvas canvas,
+    Offset center,
+    double radius,
+  ) {
+    final glow = Paint()
+      ..color = ColorPalette.sunlight.withValues(
+        alpha: 0.15,
+      );
+
+    final sun = Paint()
+      ..color = ColorPalette.sunlight.withValues(
+        alpha: 0.55,
+      );
+
+    canvas.drawCircle(center, radius * 1.25, glow);
+    canvas.drawCircle(center, radius, sun);
+  }
+
+  void _drawMoon(
+    Canvas canvas,
+    Offset center,
+    double radius,
+  ) {
+    final moon = Paint()
+      ..color = ColorPalette.moonlight.withValues(
+        alpha: 0.85,
+      );
+
+    final fullMoon = Path()
+      ..addOval(
+        Rect.fromCircle(
+          center: center,
+          radius: radius,
+        ),
+      );
+
+    final cutout = Path()
+      ..addOval(
+        Rect.fromCircle(
+          center: center +
+              Offset(
+                radius * 0.45,
+                -radius * 0.35,
+              ),
+          radius: radius * 0.95,
+        ),
+      );
+
+    final crescent = Path.combine(
+      PathOperation.difference,
+      fullMoon,
+      cutout,
+    );
+
+    canvas.drawPath(crescent, moon);
+  }
+
+  @override
+  bool shouldRepaint(_CelestialPainter oldDelegate) {
+    return oldDelegate.isDark != isDark;
+  }
+}
+
 class _BeachWavePainter extends CustomPainter {
   final bool isDark;
 
-  const _BeachWavePainter({required this.isDark});
+  const _BeachWavePainter({
+    required this.isDark,
+  });
 
   @override
   void paint(Canvas canvas, Size size) {
     final seafoam = Paint()
-      ..color = (isDark ? ColorPalette.secondary : ColorPalette.accent)
-          .withValues(alpha: isDark ? 0.12 : 0.34);
+      ..color = isDark
+          ? ColorPalette.nightWaveBack.withValues(
+              alpha: 0.65,
+            )
+          : ColorPalette.accent.withValues(
+              alpha: 0.34,
+            );
+
     final turquoise = Paint()
-      ..color = ColorPalette.secondary.withValues(
-        alpha: isDark ? 0.08 : 0.13,
-      );
+      ..color = isDark
+          ? ColorPalette.nightWaveFront.withValues(
+              alpha: 0.30,
+            )
+          : ColorPalette.secondary.withValues(
+              alpha: 0.13,
+            );
 
     final backWave = Path()
       ..moveTo(0, size.height * 0.42)
@@ -73,6 +198,7 @@ class _BeachWavePainter extends CustomPainter {
       ..lineTo(size.width, size.height)
       ..lineTo(0, size.height)
       ..close();
+
     canvas.drawPath(backWave, seafoam);
 
     final frontWave = Path()
@@ -92,10 +218,12 @@ class _BeachWavePainter extends CustomPainter {
       ..lineTo(size.width, size.height)
       ..lineTo(0, size.height)
       ..close();
+
     canvas.drawPath(frontWave, turquoise);
   }
 
   @override
-  bool shouldRepaint(_BeachWavePainter oldDelegate) =>
-      oldDelegate.isDark != isDark;
+  bool shouldRepaint(_BeachWavePainter oldDelegate) {
+    return oldDelegate.isDark != isDark;
+  }
 }

@@ -1,43 +1,71 @@
 import 'package:bork_app/theme/app_content.dart';
-import 'package:flutter/material.dart';
-import '../app_state.dart'; // Import the AppState class
-import '../widgets/onboarding_screen.dart'; // Import the OnboardingScreen class
-import 'package:bork_app/pages/welcome_page.dart'; // Import the WelcomePage class
+import 'package:bork_app/theme/app_dimensions.dart';
 import 'package:bork_app/widgets/beach_background.dart';
+import 'package:flutter/material.dart';
+
+import '../app_state.dart';
+import '../widgets/onboarding_screen.dart';
+import 'welcome_page.dart';
 
 class OnboardingPage extends StatefulWidget {
+  const OnboardingPage({super.key});
+
   @override
-  OnboardingPageState createState() => OnboardingPageState();
+  State<OnboardingPage> createState() => _OnboardingPageState();
 }
 
-class OnboardingPageState extends State<OnboardingPage> {
+class _OnboardingPageState extends State<OnboardingPage> {
+  static const _totalPages = 3;
+
   final PageController _pageController = PageController();
   int _currentPage = 0;
 
-  void _navigateToWelcome() {
+  Future<void> _navigateToWelcome() async {
+    try {
+      await AppState().markOnboardingComplete();
+    } catch (_) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context)
+        ..hideCurrentSnackBar()
+        ..showSnackBar(
+          const SnackBar(
+            content: Text(onboardingSaveError),
+            behavior: SnackBarBehavior.floating,
+          ),
+        );
+      return;
+    }
+
+    if (!mounted) return;
     Navigator.pushReplacement(
       context,
-      MaterialPageRoute(builder: (context) => WelcomePage()),
+      MaterialPageRoute<void>(builder: (context) => const WelcomePage()),
     );
   }
 
   @override
+  void dispose() {
+    _pageController.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
-    List<OnboardingScreen> onboardingScreens = [
+    final onboardingScreens = [
       OnboardingScreen(
         title: onboardingTitle,
         description: onboardingDescription,
         currentPage: _currentPage,
-        totalPages: 3,
-        onNavigateToWelcome: _navigateToWelcome, // Ensure this is passed
+        totalPages: _totalPages,
+        onNavigateToWelcome: _navigateToWelcome,
         pageController: _pageController,
       ),
       OnboardingScreen(
         title: onboardingTitle2,
         description: onboardingDescription2,
         currentPage: _currentPage,
-        totalPages: 3,
-        onNavigateToWelcome: _navigateToWelcome, // Ensure this is passed
+        totalPages: _totalPages,
+        onNavigateToWelcome: _navigateToWelcome,
         pageController: _pageController,
       ),
       OnboardingScreen(
@@ -45,10 +73,7 @@ class OnboardingPageState extends State<OnboardingPage> {
         description: onboardingDescription3,
         isLastPage: true,
         currentPage: _currentPage,
-        totalPages: 3,
-        onLastPageNext: () async {
-          await AppState().markOnboardingComplete();
-        },
+        totalPages: _totalPages,
         onNavigateToWelcome: _navigateToWelcome,
         pageController: _pageController,
       ),
@@ -57,21 +82,23 @@ class OnboardingPageState extends State<OnboardingPage> {
     return Scaffold(
       backgroundColor: Colors.transparent,
       body: BeachBackground(
-        child: Column(
-          children: [
-            Expanded(
-              child: PageView(
-                controller: _pageController,
-                onPageChanged: (int page) {
-                  setState(() {
-                    _currentPage = page;
-                  });
-                },
-                children: onboardingScreens,
+        child: SafeArea(
+          child: Column(
+            children: [
+              Expanded(
+                child: PageView(
+                  controller: _pageController,
+                  onPageChanged: (page) {
+                    setState(() {
+                      _currentPage = page;
+                    });
+                  },
+                  children: onboardingScreens,
+                ),
               ),
-            ),
-            SizedBox(height: 20),
-          ],
+              const SizedBox(height: AppDimensions.spacingL),
+            ],
+          ),
         ),
       ),
     );

@@ -1,104 +1,198 @@
 import 'package:flutter/material.dart';
+
+import 'app_dimensions.dart';
 import 'color_palette.dart';
 
 class AppTheme {
-  static ThemeData lightTheme = ThemeData.light().copyWith(
-    colorScheme: ColorScheme.light(
-      primary: ColorPalette.tertiary,
+  const AppTheme._();
+
+  static final ThemeData lightTheme = _buildTheme(false);
+  static final ThemeData darkTheme = _buildTheme(true);
+
+  static ThemeData _buildTheme(bool isDark) {
+    final baseTheme = isDark ? ThemeData.dark() : ThemeData.light();
+
+    final background =
+        isDark ? ColorPalette.darkBackground : ColorPalette.background;
+
+    final surface = isDark ? ColorPalette.darkSurface : ColorPalette.surface;
+
+    final textPrimary =
+        isDark ? ColorPalette.darkTextPrimary : ColorPalette.textPrimary;
+
+    final textSecondary =
+        isDark ? ColorPalette.darkTextSecondary : ColorPalette.textSecondary;
+
+    final primary = isDark ? ColorPalette.darkPrimary : ColorPalette.tertiary;
+
+    final onPrimary =
+        isDark ? ColorPalette.darkBackground : ColorPalette.buttonText;
+
+    final colorScheme = baseTheme.colorScheme.copyWith(
+      primary: primary,
       secondary: ColorPalette.secondary,
       tertiary: ColorPalette.primary,
-      surface: ColorPalette.surface,
-      onPrimary: ColorPalette.buttonText,
-      onSecondary: ColorPalette.textPrimary,
-      onSurface: ColorPalette.textPrimary,
-    ),
-    scaffoldBackgroundColor: ColorPalette.background,
-    textTheme: TextTheme(
-      bodyLarge: TextStyle(color: ColorPalette.textPrimary, fontSize: 16),
-      bodyMedium: TextStyle(color: ColorPalette.textSecondary, fontSize: 14),
-      headlineLarge: TextStyle(
-        color: ColorPalette.textPrimary,
-        fontSize: 32,
-        fontWeight: FontWeight.bold,
-      ),
-      headlineMedium: TextStyle(color: ColorPalette.textPrimary, fontSize: 28),
-      labelLarge: TextStyle(
-        color: ColorPalette.buttonText,
-        fontSize: 16,
-        fontWeight: FontWeight.bold,
-      ),
-    ),
-    buttonTheme: ButtonThemeData(
-      buttonColor: ColorPalette.primary,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(8),
-      ),
-    ),
-    elevatedButtonTheme: ElevatedButtonThemeData(
-      style: ElevatedButton.styleFrom(
-        backgroundColor: ColorPalette.tertiary,
-        foregroundColor: ColorPalette.buttonText,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-        padding: EdgeInsets.symmetric(vertical: 12, horizontal: 16),
-      ),
-    ),
-    iconTheme: IconThemeData(color: ColorPalette.textPrimary),
-  );
+      surface: surface,
+      onPrimary: onPrimary,
+      onSecondary:
+          isDark ? ColorPalette.darkBackground : ColorPalette.textPrimary,
+      onSurface: textPrimary,
+    );
 
-  static ThemeData darkTheme = ThemeData.dark().copyWith(
-    colorScheme: ColorScheme.dark(
-      primary: ColorPalette.secondary,
-      secondary: ColorPalette.secondary,
-      tertiary: ColorPalette.primary,
-      surface: ColorPalette.darkSurface,
-      onPrimary: ColorPalette.darkBackground,
-      onSecondary: ColorPalette.darkBackground,
-      onSurface: ColorPalette.darkTextPrimary,
-    ),
-    scaffoldBackgroundColor: ColorPalette.darkBackground,
-    textTheme: TextTheme(
-      bodyLarge: TextStyle(color: ColorPalette.darkTextPrimary, fontSize: 16),
-      bodyMedium:
-          TextStyle(color: ColorPalette.darkTextSecondary, fontSize: 14),
-      headlineLarge: TextStyle(
-        color: ColorPalette.darkTextPrimary,
-        fontSize: 32,
-        fontWeight: FontWeight.bold,
+    final buttonShape = RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(
+        AppDimensions.radiusLarge,
       ),
-      headlineMedium:
-          TextStyle(color: ColorPalette.darkTextPrimary, fontSize: 28),
-      labelLarge: TextStyle(
-        color: ColorPalette.buttonText,
-        fontSize: 16,
-        fontWeight: FontWeight.bold,
-      ),
-    ),
-    elevatedButtonTheme: ElevatedButtonThemeData(
-      style: ElevatedButton.styleFrom(
-        backgroundColor: ColorPalette.secondary,
-        foregroundColor: ColorPalette.darkBackground,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
-        padding: EdgeInsets.symmetric(vertical: 12, horizontal: 16),
-      ),
-    ),
-    iconTheme: IconThemeData(color: ColorPalette.darkTextPrimary),
-  );
+    );
 
-  static final ButtonStyle primaryButtonStyle = ButtonStyle(
-    padding: WidgetStateProperty.all(
-        EdgeInsets.symmetric(vertical: 12, horizontal: 16)),
-    shape: WidgetStateProperty.all(
-        RoundedRectangleBorder(borderRadius: BorderRadius.circular(8))),
-    backgroundColor: WidgetStateProperty.all(Colors.transparent),
-    foregroundColor: WidgetStateProperty.all(ColorPalette.buttonText),
-  );
+    const buttonPadding = EdgeInsets.symmetric(
+      vertical: AppDimensions.spacingM,
+      horizontal: AppDimensions.spacingL,
+    );
 
-  static final ButtonStyle secondaryButtonStyle = ButtonStyle(
-    padding: WidgetStateProperty.all(
-        EdgeInsets.symmetric(vertical: 12, horizontal: 16)),
-    shape: WidgetStateProperty.all(
-        RoundedRectangleBorder(borderRadius: BorderRadius.circular(8))),
-    backgroundColor: WidgetStateProperty.all(Colors.transparent),
-    foregroundColor: WidgetStateProperty.all(ColorPalette.buttonText),
-  );
+    const buttonTextStyle = TextStyle(
+      fontSize: 17,
+      fontWeight: FontWeight.w600,
+    );
+
+    return baseTheme.copyWith(
+      colorScheme: colorScheme,
+      scaffoldBackgroundColor: background,
+
+      // Typography
+      textTheme: baseTheme.textTheme.copyWith(
+        bodyLarge: TextStyle(
+          color: textPrimary,
+          fontSize: 16,
+        ),
+        bodyMedium: TextStyle(
+          color: textSecondary,
+          fontSize: 14,
+        ),
+        headlineLarge: TextStyle(
+          color: textPrimary,
+          fontSize: 32,
+          fontWeight: FontWeight.bold,
+        ),
+        headlineMedium: TextStyle(
+          color: textPrimary,
+          fontSize: 28,
+          fontWeight: FontWeight.w700,
+        ),
+        labelLarge: TextStyle(
+          color: textPrimary,
+          fontSize: 17,
+          fontWeight: FontWeight.w600,
+        ),
+        labelMedium: TextStyle(
+          color: textPrimary,
+          fontSize: 12,
+          fontWeight: FontWeight.w700,
+        ),
+      ),
+
+      // Primary buttons
+      elevatedButtonTheme: ElevatedButtonThemeData(
+        style: ElevatedButton.styleFrom(
+          backgroundColor: primary,
+          foregroundColor: onPrimary,
+          minimumSize: const Size(
+            0,
+            AppDimensions.buttonHeight,
+          ),
+          padding: buttonPadding,
+          shape: buttonShape,
+          textStyle: buttonTextStyle,
+        ),
+      ),
+
+      // Secondary buttons
+      outlinedButtonTheme: OutlinedButtonThemeData(
+        style: OutlinedButton.styleFrom(
+          foregroundColor: primary,
+          minimumSize: const Size(
+            0,
+            AppDimensions.buttonHeight,
+          ),
+          padding: buttonPadding,
+          shape: buttonShape,
+          textStyle: buttonTextStyle,
+          side: BorderSide(
+            color: primary,
+            width: AppDimensions.borderWidth,
+          ),
+        ),
+      ),
+
+      // Text actions
+      textButtonTheme: TextButtonThemeData(
+        style: TextButton.styleFrom(
+          foregroundColor: primary,
+          textStyle: buttonTextStyle,
+        ),
+      ),
+
+      // Icon actions
+      iconButtonTheme: IconButtonThemeData(
+        style: IconButton.styleFrom(
+          foregroundColor: primary,
+        ),
+      ),
+
+      // Text input fields
+      inputDecorationTheme: InputDecorationTheme(
+        filled: true,
+        fillColor: surface,
+        border: _inputBorder(Colors.transparent),
+        enabledBorder: _inputBorder(
+          ColorPalette.accent,
+        ),
+        focusedBorder: _inputBorder(
+          primary,
+          width: AppDimensions.focusedBorderWidth,
+        ),
+        errorBorder: _inputBorder(
+          colorScheme.error,
+        ),
+        focusedErrorBorder: _inputBorder(
+          colorScheme.error,
+          width: AppDimensions.focusedBorderWidth,
+        ),
+        disabledBorder: _inputBorder(
+          colorScheme.onSurface.withValues(alpha: 0.12),
+        ),
+        labelStyle: TextStyle(
+          color: textSecondary,
+        ),
+        hintStyle: TextStyle(
+          color: textSecondary,
+        ),
+      ),
+
+      // Icons
+      iconTheme: IconThemeData(
+        color: textPrimary,
+      ),
+
+      // Loading indicators
+      progressIndicatorTheme: ProgressIndicatorThemeData(
+        color: primary,
+      ),
+    );
+  }
+
+  static OutlineInputBorder _inputBorder(
+    Color color, {
+    double width = AppDimensions.borderWidth,
+  }) {
+    return OutlineInputBorder(
+      borderRadius: BorderRadius.circular(
+        AppDimensions.radiusLarge,
+      ),
+      borderSide: BorderSide(
+        color: color,
+        width: width,
+      ),
+    );
+  }
 }

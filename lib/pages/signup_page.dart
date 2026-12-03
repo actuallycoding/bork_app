@@ -1,7 +1,11 @@
-import 'package:bork_app/theme/color_palette.dart';
+import 'package:bork_app/theme/app_content.dart';
+import 'package:bork_app/theme/app_dimensions.dart';
+import 'package:bork_app/state/signup_state.dart';
+import 'package:bork_app/utils/validators.dart';
 import 'package:bork_app/widgets/beach_background.dart';
 import 'package:bork_app/widgets/pomeranian_run_cycle.dart';
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
 class SignupPage extends StatefulWidget {
   const SignupPage({super.key});
@@ -13,6 +17,13 @@ class SignupPage extends StatefulWidget {
 class _SignupPageState extends State<SignupPage> {
   final _formKey = GlobalKey<FormState>();
   final _pupNameController = TextEditingController();
+  bool _loadFailed = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _restoreDraft();
+  }
 
   @override
   void dispose() {
@@ -20,15 +31,49 @@ class _SignupPageState extends State<SignupPage> {
     super.dispose();
   }
 
-  void _savePupName() {
+  Future<void> _restoreDraft() async {
+    try {
+      final signupState = context.read<SignupState>();
+      await signupState.loadDraft();
+      if (!mounted) return;
+      _pupNameController.text = signupState.draft.dogName;
+      setState(() {
+        _loadFailed = false;
+      });
+    } catch (_) {
+      if (!mounted) return;
+      setState(() {
+        _loadFailed = true;
+      });
+    }
+  }
+
+  Future<void> _savePupName() async {
+    final signupState = context.read<SignupState>();
+    if (signupState.isLoading || _loadFailed) return;
     if (!_formKey.currentState!.validate()) return;
 
     FocusScope.of(context).unfocus();
+    try {
+      await signupState.updateDraft(
+        signupState.draft.copyWith(
+          dogName: _pupNameController.text.trim(),
+        ),
+      );
+      if (!mounted) return;
+      _showMessage(pupNameSuccess(_pupNameController.text.trim()));
+    } catch (_) {
+      if (!mounted) return;
+      _showMessage(signupSaveError);
+    }
+  }
+
+  void _showMessage(String message) {
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
       ..showSnackBar(
         SnackBar(
-          content: Text('Nice to meet you, ${_pupNameController.text.trim()}!'),
+          content: Text(message),
           behavior: SnackBarBehavior.floating,
         ),
       );
@@ -36,6 +81,9 @@ class _SignupPageState extends State<SignupPage> {
 
   @override
   Widget build(BuildContext context) {
+    final signupState = context.watch<SignupState>();
+    final isBusy = signupState.isLoading;
+    final loadFailed = _loadFailed;
     final imageSize = PomeranianRunCycle.sizeForScreenWidth(
       MediaQuery.sizeOf(context).width,
     );
@@ -64,10 +112,16 @@ class _SignupPageState extends State<SignupPage> {
                             BoxConstraints(minHeight: constraints.maxHeight),
                         child: Center(
                           child: ConstrainedBox(
-                            constraints: const BoxConstraints(maxWidth: 480),
+                            constraints: const BoxConstraints(
+                              maxWidth: AppDimensions.formMaxWidth,
+                            ),
                             child: Padding(
-                              padding:
-                                  const EdgeInsets.fromLTRB(24, 20, 24, 28),
+                              padding: const EdgeInsets.fromLTRB(
+                                AppDimensions.spacingXL,
+                                AppDimensions.spacingL + AppDimensions.spacingS,
+                                AppDimensions.spacingXL,
+                                AppDimensions.spacingXXL,
+                              ),
                               child: Form(
                                 key: _formKey,
                                 child: Column(
@@ -80,22 +134,28 @@ class _SignupPageState extends State<SignupPage> {
                                         size: imageSize,
                                       ),
                                     ),
-                                    const SizedBox(height: 12),
+                                    const SizedBox(
+                                      height: AppDimensions.spacingM,
+                                    ),
                                     Text(
-                                      'PUP PROFILE  ·  01',
+                                      pupNameStepLabel,
                                       textAlign: TextAlign.center,
                                       style: Theme.of(context)
                                           .textTheme
                                           .labelMedium
                                           ?.copyWith(
-                                            color: ColorPalette.tertiary,
+                                            color: Theme.of(context)
+                                                .colorScheme
+                                                .primary,
                                             letterSpacing: 1.4,
                                             fontWeight: FontWeight.w700,
                                           ),
                                     ),
-                                    const SizedBox(height: 12),
+                                    const SizedBox(
+                                      height: AppDimensions.spacingM,
+                                    ),
                                     Text(
-                                      'What’s your pup’s name?',
+                                      pupNameTitle,
                                       textAlign: TextAlign.center,
                                       style: Theme.of(context)
                                           .textTheme
@@ -104,57 +164,49 @@ class _SignupPageState extends State<SignupPage> {
                                             fontWeight: FontWeight.w700,
                                           ),
                                     ),
-                                    const SizedBox(height: 10),
+                                    const SizedBox(
+                                      height: AppDimensions.spacingS,
+                                    ),
                                     Text(
-                                      'Every great playdate starts with an introduction.',
+                                      pupNameDescription,
                                       textAlign: TextAlign.center,
                                       style:
                                           Theme.of(context).textTheme.bodyLarge,
                                     ),
-                                    const SizedBox(height: 28),
+                                    if (loadFailed) ...[
+                                      const SizedBox(
+                                        height: AppDimensions.spacingM,
+                                      ),
+                                      Text(
+                                        signupRestoreError,
+                                        textAlign: TextAlign.center,
+                                        style: TextStyle(
+                                          color: Theme.of(context)
+                                              .colorScheme
+                                              .error,
+                                        ),
+                                      ),
+                                      TextButton(
+                                        onPressed:
+                                            isBusy ? null : _restoreDraft,
+                                        child: const Text(retryButtonText),
+                                      ),
+                                    ],
+                                    const SizedBox(
+                                      height: AppDimensions.spacingXL,
+                                    ),
                                     TextFormField(
                                       controller: _pupNameController,
+                                      enabled: !isBusy && !loadFailed,
                                       textCapitalization:
                                           TextCapitalization.words,
                                       textInputAction: TextInputAction.done,
                                       onFieldSubmitted: (_) => _savePupName(),
-                                      validator: (value) {
-                                        if (value == null ||
-                                            value.trim().isEmpty) {
-                                          return 'Enter your pup’s name to continue.';
-                                        }
-                                        return null;
-                                      },
-                                      decoration: InputDecoration(
-                                        labelText: 'Pup’s name',
-                                        hintText: 'e.g. Bork',
-                                        prefixIcon:
-                                            const Icon(Icons.pets_outlined),
-                                        filled: true,
-                                        fillColor: Theme.of(context)
-                                            .colorScheme
-                                            .surface,
-                                        border: OutlineInputBorder(
-                                          borderRadius:
-                                              BorderRadius.circular(18),
-                                          borderSide: BorderSide.none,
-                                        ),
-                                        enabledBorder: OutlineInputBorder(
-                                          borderRadius:
-                                              BorderRadius.circular(18),
-                                          borderSide: BorderSide(
-                                            color: ColorPalette.accent,
-                                            width: 1.5,
-                                          ),
-                                        ),
-                                        focusedBorder: OutlineInputBorder(
-                                          borderRadius:
-                                              BorderRadius.circular(18),
-                                          borderSide: BorderSide(
-                                            color: ColorPalette.primary,
-                                            width: 2,
-                                          ),
-                                        ),
+                                      validator: Validators.dogName,
+                                      decoration: const InputDecoration(
+                                        labelText: pupNameLabel,
+                                        hintText: pupNameHint,
+                                        prefixIcon: Icon(Icons.pets_outlined),
                                       ),
                                     ),
                                   ],
@@ -169,29 +221,23 @@ class _SignupPageState extends State<SignupPage> {
                 ),
               ),
               Padding(
-                padding: const EdgeInsets.fromLTRB(24, 8, 24, 20),
+                padding: const EdgeInsets.fromLTRB(
+                  AppDimensions.spacingXL,
+                  AppDimensions.spacingS,
+                  AppDimensions.spacingXL,
+                  AppDimensions.spacingL + AppDimensions.spacingS,
+                ),
                 child: Center(
                   child: ConstrainedBox(
-                    constraints: const BoxConstraints(maxWidth: 432),
+                    constraints: const BoxConstraints(
+                      maxWidth: AppDimensions.buttonMaxWidth,
+                    ),
                     child: SizedBox(
                       width: double.infinity,
-                      height: 56,
+                      height: AppDimensions.buttonHeight,
                       child: ElevatedButton(
-                        onPressed: _savePupName,
-                        style: ElevatedButton.styleFrom(
-                          backgroundColor: ColorPalette.tertiary,
-                          foregroundColor: ColorPalette.buttonText,
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(18),
-                          ),
-                        ),
-                        child: const Text(
-                          'Continue',
-                          style: TextStyle(
-                            fontSize: 17,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
+                        onPressed: isBusy || loadFailed ? null : _savePupName,
+                        child: const Text(continueButtonText),
                       ),
                     ),
                   ),
