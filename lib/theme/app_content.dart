@@ -55,7 +55,27 @@ const String pupBirthdayRequired = 'Please select a birthday.';
 
 const String pupBirthdayFutureError = 'Birthday cannot be in the future.';
 
-const String pupBirthdaySaved = 'Birthday saved successfully!';
+// Pup sex
+String pupSexTitle(String name) => 'Is $name a boy or a girl?';
+
+const String pupSexDescription = 'Tell us a little more about your pup.';
+
+const String pupSexLabel = 'Sex';
+
+const String pupMaleLabel = 'Boy';
+const String pupFemaleLabel = 'Girl';
+
+// Pup sterilisation
+String pupSterilisationTitle(String name) => 'Is $name sterilised?';
+
+const String pupSterilisationDescription =
+    'This helps us find suitable playmates.';
+
+const String pupSterilisationLabel = 'Sterilisation status';
+
+// Common choices
+const String yesLabel = 'Yes';
+const String noLabel = 'No';
 
 // Common actions
 const String continueButtonText = 'Continue';
@@ -67,6 +87,7 @@ const String signupRestoreError = 'Unable to restore your signup progress.';
 
 const String signupSaveError =
     'Unable to save your progress. Please try again.';
+const String pupProfileSaved = 'Pup profile saved successfully!';
 
 // Common age formatting
 String formatAge({
@@ -103,7 +124,8 @@ String _formatAgeUnit(int value, String unit) =>
     '$value $unit${value == 1 ? '' : 's'}';
 
 // Common selection content
-const String dropdownHint = 'Select an option';
+const String selectionHint = 'Select an option';
+const String selectionRequired = 'Please select an option.';
 const String dropdownSearchHint = 'Search...';
 const String dropdownNoResults = 'No matching results';
 

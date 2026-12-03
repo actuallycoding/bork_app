@@ -23,4 +23,30 @@ void main() {
       );
     });
   });
+
+  group('Validators.pupSex', () {
+    test('accepts male and female values', () {
+      expect(Validators.pupSex('male'), isNull);
+      expect(Validators.pupSex('female'), isNull);
+    });
+
+    test('requires a valid sex choice', () {
+      expect(Validators.pupSex(null), selectionRequired);
+      expect(Validators.pupSex('unknown'), selectionRequired);
+    });
+  });
+
+  group('Validators.pupSterilisation', () {
+    test('accepts both yes and no answers', () {
+      expect(Validators.pupSterilisation(true), isNull);
+      expect(Validators.pupSterilisation(false), isNull);
+    });
+
+    test('requires an answer', () {
+      expect(
+        Validators.pupSterilisation(null),
+        selectionRequired,
+      );
+    });
+  });
 }

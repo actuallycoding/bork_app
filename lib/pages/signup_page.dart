@@ -7,6 +7,7 @@ import 'package:bork_app/utils/date_utils.dart';
 import 'package:bork_app/utils/validators.dart';
 import 'package:bork_app/widgets/pomeranian_run_cycle.dart';
 import 'package:bork_app/widgets/searchable_dropdown.dart';
+import 'package:bork_app/widgets/single_choice_field.dart';
 import 'package:bork_app/widgets/signup/signup_header.dart';
 import 'package:bork_app/widgets/signup/signup_layout.dart';
 import 'package:flutter/material.dart';
@@ -29,6 +30,8 @@ class _SignupPageState extends State<SignupPage> {
   List<DropdownOption> _breedOptions = const [];
   String? _selectedBreed;
   DateTime? _selectedBirthday;
+  String? _selectedSex;
+  bool? _selectedSterilisation;
 
   bool _isRestoring = true;
   String? _loadError;
@@ -88,6 +91,8 @@ class _SignupPageState extends State<SignupPage> {
             ? draft.breed
             : null;
         _selectedBirthday = draft.birthDate;
+        _selectedSex = draft.sex;
+        _selectedSterilisation = draft.isSterilised;
       });
     } catch (_) {
       if (!mounted) return;
@@ -148,6 +153,12 @@ class _SignupPageState extends State<SignupPage> {
       SignupStep.pupBirthday => signupState.draft.copyWith(
           birthDate: _selectedBirthday,
         ),
+      SignupStep.pupSex => signupState.draft.copyWith(
+          sex: _selectedSex,
+        ),
+      SignupStep.pupSterilisation => signupState.draft.copyWith(
+          isSterilised: _selectedSterilisation,
+        ),
     };
 
     try {
@@ -162,7 +173,7 @@ class _SignupPageState extends State<SignupPage> {
           _currentStep = next;
         });
       } else {
-        _showMessage(pupBirthdaySaved);
+        _showMessage(pupProfileSaved);
       }
     } catch (_) {
       if (!mounted) return;
@@ -267,6 +278,62 @@ class _SignupPageState extends State<SignupPage> {
     );
   }
 
+  Widget _buildSexInput({required bool enabled}) {
+    return Semantics(
+      label: _currentStep.label,
+      hint: _currentStep.hint,
+      child: SingleChoiceField<String>(
+        options: const [
+          ChoiceOption(
+            value: 'male',
+            label: pupMaleLabel,
+            icon: Icons.male,
+          ),
+          ChoiceOption(
+            value: 'female',
+            label: pupFemaleLabel,
+            icon: Icons.female,
+          ),
+        ],
+        value: _selectedSex,
+        validator: Validators.pupSex,
+        enabled: enabled,
+        onChanged: (value) {
+          setState(() {
+            _selectedSex = value;
+          });
+        },
+      ),
+    );
+  }
+
+  Widget _buildSterilisationInput({required bool enabled}) {
+    return Semantics(
+      label: _currentStep.label,
+      hint: _currentStep.hint,
+      child: SingleChoiceField<bool>(
+        options: const [
+          ChoiceOption(
+            value: true,
+            label: yesLabel,
+          ),
+          ChoiceOption(
+            value: false,
+            label: noLabel,
+          ),
+        ],
+        value: _selectedSterilisation,
+        validator: Validators.pupSterilisation,
+        enabled: enabled,
+        onChanged: (value) {
+          setState(() {
+            _selectedSterilisation = value;
+          });
+        },
+      ),
+    );
+  }
+
   // Render the input required by the current step.
   Widget _buildInput({required bool enabled}) {
     return switch (_currentStep) {
@@ -305,6 +372,8 @@ class _SignupPageState extends State<SignupPage> {
           },
         ),
       SignupStep.pupBirthday => _buildBirthdayInput(enabled: enabled),
+      SignupStep.pupSex => _buildSexInput(enabled: enabled),
+      SignupStep.pupSterilisation => _buildSterilisationInput(enabled: enabled),
     };
   }
 

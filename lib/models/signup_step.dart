@@ -15,6 +15,16 @@ enum SignupStep {
     description: pupBirthdayDescription,
     label: pupBirthdayLabel,
     hint: pupBirthdayHint,
+  ),
+  pupSex(
+    description: pupSexDescription,
+    label: pupSexLabel,
+    hint: selectionHint,
+  ),
+  pupSterilisation(
+    description: pupSterilisationDescription,
+    label: pupSterilisationLabel,
+    hint: selectionHint,
   );
 
   const SignupStep({
@@ -32,6 +42,8 @@ enum SignupStep {
       SignupStep.pupName => pupNameTitle,
       SignupStep.pupBreed => pupBreedTitle(dogName),
       SignupStep.pupBirthday => pupBirthdayTitle(dogName),
+      SignupStep.pupSex => pupSexTitle(dogName),
+      SignupStep.pupSterilisation => pupSterilisationTitle(dogName),
     };
   }
 

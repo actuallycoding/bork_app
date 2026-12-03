@@ -51,7 +51,7 @@ class SearchableDropdown extends StatelessWidget {
     required this.label,
     required this.onChanged,
     this.value,
-    this.hint = dropdownHint,
+    this.hint = selectionHint,
     this.searchHint = dropdownSearchHint,
     this.prefixIcon,
     this.validator,

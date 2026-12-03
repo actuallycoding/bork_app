@@ -42,6 +42,18 @@ class Validators {
     return null;
   }
 
+  static String? pupSex(String? value) {
+    if (value != 'male' && value != 'female') {
+      return selectionRequired;
+    }
+
+    return null;
+  }
+
+  static String? pupSterilisation(bool? value) {
+    return value == null ? selectionRequired : null;
+  }
+
   static String? ownerName(String? value) {
     return requiredText(
       value,
