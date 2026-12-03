@@ -40,8 +40,22 @@ const String pupBreedLabel = 'Breed';
 const String pupBreedHint = 'Select a breed';
 const String pupBreedSearchHint = 'Search breeds...';
 const String pupBreedRequired = 'Please select a breed.';
-const String pupBreedSaved = 'Breed saved successfully!';
 const String pupBreedLoadError = 'Unable to load dog breeds. Please try again.';
+
+// Pup birthday
+String pupBirthdayTitle(String name) => 'When is $name’s birthday?';
+
+const String pupBirthdayDescription =
+    'An estimated birthday is perfectly fine if you’re unsure!';
+
+const String pupBirthdayLabel = 'Birthday';
+const String pupBirthdayHint = 'Select a birthday';
+
+const String pupBirthdayRequired = 'Please select a birthday.';
+
+const String pupBirthdayFutureError = 'Birthday cannot be in the future.';
+
+const String pupBirthdaySaved = 'Birthday saved successfully!';
 
 // Common actions
 const String continueButtonText = 'Continue';
@@ -53,6 +67,40 @@ const String signupRestoreError = 'Unable to restore your signup progress.';
 
 const String signupSaveError =
     'Unable to save your progress. Please try again.';
+
+// Common age formatting
+String formatAge({
+  required int years,
+  required int months,
+  required int days,
+}) {
+  final parts = <String>[];
+
+  if (years > 0) {
+    parts.add(_formatAgeUnit(years, 'year'));
+  }
+
+  if (months > 0) {
+    parts.add(_formatAgeUnit(months, 'month'));
+  }
+
+  if (parts.isEmpty) {
+    final weeks = days ~/ 7;
+
+    if (weeks > 0) {
+      parts.add(_formatAgeUnit(weeks, 'week'));
+    } else if (days > 0) {
+      parts.add(_formatAgeUnit(days, 'day'));
+    } else {
+      return 'Born today';
+    }
+  }
+
+  return '${parts.join(' ')} old';
+}
+
+String _formatAgeUnit(int value, String unit) =>
+    '$value $unit${value == 1 ? '' : 's'}';
 
 // Common selection content
 const String dropdownHint = 'Select an option';

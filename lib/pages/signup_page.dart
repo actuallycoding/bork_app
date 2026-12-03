@@ -3,6 +3,7 @@ import 'package:bork_app/theme/app_dimensions.dart';
 import 'package:bork_app/models/signup_step.dart';
 import 'package:bork_app/services/asset_service.dart';
 import 'package:bork_app/state/signup_state.dart';
+import 'package:bork_app/utils/date_utils.dart';
 import 'package:bork_app/utils/validators.dart';
 import 'package:bork_app/widgets/pomeranian_run_cycle.dart';
 import 'package:bork_app/widgets/searchable_dropdown.dart';
@@ -27,6 +28,7 @@ class _SignupPageState extends State<SignupPage> {
 
   List<DropdownOption> _breedOptions = const [];
   String? _selectedBreed;
+  DateTime? _selectedBirthday;
 
   bool _isRestoring = true;
   String? _loadError;
@@ -85,6 +87,7 @@ class _SignupPageState extends State<SignupPage> {
         )
             ? draft.breed
             : null;
+        _selectedBirthday = draft.birthDate;
       });
     } catch (_) {
       if (!mounted) return;
@@ -142,6 +145,9 @@ class _SignupPageState extends State<SignupPage> {
       SignupStep.pupBreed => signupState.draft.copyWith(
           breed: _selectedBreed,
         ),
+      SignupStep.pupBirthday => signupState.draft.copyWith(
+          birthDate: _selectedBirthday,
+        ),
     };
 
     try {
@@ -156,8 +162,7 @@ class _SignupPageState extends State<SignupPage> {
           _currentStep = next;
         });
       } else {
-        // Temporary endpoint until more steps are added.
-        _showMessage(pupBreedSaved);
+        _showMessage(pupBirthdaySaved);
       }
     } catch (_) {
       if (!mounted) return;
@@ -172,6 +177,94 @@ class _SignupPageState extends State<SignupPage> {
       ..showSnackBar(
         SnackBar(content: Text(message), behavior: SnackBarBehavior.floating),
       );
+  }
+
+  Widget _buildBirthdayInput({required bool enabled}) {
+    return FormField<DateTime>(
+      initialValue: _selectedBirthday,
+      enabled: enabled,
+      validator: Validators.pupBirthday,
+      builder: (field) {
+        final date = field.value;
+
+        return InkWell(
+          onTap: !enabled
+              ? null
+              : () async {
+                  final now = DateTime.now();
+                  final today = DateTime(now.year, now.month, now.day);
+                  final firstDate = DateTime(1900);
+                  final savedDate = date == null
+                      ? today
+                      : DateTime(date.year, date.month, date.day);
+                  final initialDate =
+                      savedDate.isBefore(firstDate) || savedDate.isAfter(today)
+                          ? today
+                          : savedDate;
+
+                  final selectedDate = await showDatePicker(
+                    context: context,
+                    initialDate: initialDate,
+                    firstDate: firstDate,
+                    lastDate: today,
+                  );
+
+                  if (selectedDate == null || !mounted || !field.mounted) {
+                    return;
+                  }
+
+                  field.didChange(selectedDate);
+                  setState(() {
+                    _selectedBirthday = selectedDate;
+                  });
+                },
+          child: InputDecorator(
+            isEmpty: date == null,
+            decoration: InputDecoration(
+              labelText: _currentStep.label,
+              floatingLabelBehavior: FloatingLabelBehavior.always,
+              prefixIcon: const Icon(Icons.cake_outlined),
+              suffixIcon: const Icon(Icons.calendar_today_outlined),
+              errorText: field.errorText,
+              enabled: enabled,
+            ),
+            child: Text(
+              date == null
+                  ? _currentStep.hint
+                  : MaterialLocalizations.of(context).formatShortDate(date),
+              style: date == null
+                  ? Theme.of(context).textTheme.bodyMedium
+                  : Theme.of(context).textTheme.bodyLarge,
+            ),
+          ),
+        );
+      },
+    );
+  }
+
+  Widget _buildAgePreview() {
+    final birthday = _selectedBirthday;
+
+    if (birthday == null || Validators.pupBirthday(birthday) != null) {
+      return const SizedBox.shrink();
+    }
+
+    final age = AppDateUtils.calculateAge(birthday);
+
+    return Padding(
+      padding: const EdgeInsets.only(
+        top: AppDimensions.spacingM,
+      ),
+      child: Text(
+        formatAge(
+          years: age.years,
+          months: age.months,
+          days: age.days,
+        ),
+        textAlign: TextAlign.center,
+        style: Theme.of(context).textTheme.titleLarge,
+      ),
+    );
   }
 
   // Render the input required by the current step.
@@ -211,6 +304,7 @@ class _SignupPageState extends State<SignupPage> {
             });
           },
         ),
+      SignupStep.pupBirthday => _buildBirthdayInput(enabled: enabled),
     };
   }
 
@@ -258,6 +352,7 @@ class _SignupPageState extends State<SignupPage> {
             _buildInput(
               enabled: !isBusy && loadError == null,
             ),
+            if (_currentStep == SignupStep.pupBirthday) _buildAgePreview(),
           ],
         ),
       ),

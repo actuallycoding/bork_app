@@ -10,6 +10,11 @@ enum SignupStep {
     description: pupBreedDescription,
     label: pupBreedLabel,
     hint: pupBreedHint,
+  ),
+  pupBirthday(
+    description: pupBirthdayDescription,
+    label: pupBirthdayLabel,
+    hint: pupBirthdayHint,
   );
 
   const SignupStep({
@@ -26,6 +31,7 @@ enum SignupStep {
     return switch (this) {
       SignupStep.pupName => pupNameTitle,
       SignupStep.pupBreed => pupBreedTitle(dogName),
+      SignupStep.pupBirthday => pupBirthdayTitle(dogName),
     };
   }
 

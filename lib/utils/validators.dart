@@ -1,3 +1,6 @@
+import 'package:bork_app/theme/app_content.dart';
+import 'package:bork_app/utils/date_utils.dart';
+
 class Validators {
   const Validators._();
 
@@ -25,6 +28,18 @@ class Validators {
       fieldName: 'your pup’s name',
       maxLength: 50,
     );
+  }
+
+  static String? pupBirthday(DateTime? value) {
+    if (value == null) {
+      return pupBirthdayRequired;
+    }
+
+    if (AppDateUtils.isFutureDate(value)) {
+      return pupBirthdayFutureError;
+    }
+
+    return null;
   }
 
   static String? ownerName(String? value) {

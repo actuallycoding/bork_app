@@ -23,6 +23,9 @@ class AppTheme {
     final textSecondary =
         isDark ? ColorPalette.darkTextSecondary : ColorPalette.textSecondary;
 
+    final headingText =
+        isDark ? ColorPalette.darkHeadingText : ColorPalette.headingText;
+
     final primary = isDark ? ColorPalette.darkPrimary : ColorPalette.tertiary;
 
     final onPrimary =
@@ -70,14 +73,19 @@ class AppTheme {
           fontSize: 14,
         ),
         headlineLarge: TextStyle(
-          color: textPrimary,
+          color: headingText,
           fontSize: 32,
           fontWeight: FontWeight.bold,
         ),
         headlineMedium: TextStyle(
-          color: textPrimary,
+          color: headingText,
           fontSize: 28,
           fontWeight: FontWeight.w700,
+        ),
+        titleLarge: TextStyle(
+          color: headingText,
+          fontSize: 20,
+          fontWeight: FontWeight.w600,
         ),
         labelLarge: TextStyle(
           color: textPrimary,
