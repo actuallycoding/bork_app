@@ -19,8 +19,10 @@ const String loginButtonText = 'Log In';
 const String signUpButtonText = 'Sign Up';
 
 // Signup – Pup profile
-const String pupNameStepLabel = 'PUP PROFILE  ·  01';
+String pupProfileStepLabel(int step) =>
+    'PUP PROFILE  ·  ${step.toString().padLeft(2, '0')}';
 
+// Pup name
 const String pupNameTitle = 'What’s your pup’s name?';
 
 const String pupNameDescription =
@@ -29,8 +31,21 @@ const String pupNameDescription =
 const String pupNameLabel = 'Pup’s name';
 const String pupNameHint = 'e.g. Bork';
 
+// Pup breed
+String pupBreedTitle(String name) => 'What breed is $name?';
+
+const String pupBreedDescription = 'Purebred, mixed or a little mystery?';
+
+const String pupBreedLabel = 'Breed';
+const String pupBreedHint = 'Select a breed';
+const String pupBreedSearchHint = 'Search breeds...';
+const String pupBreedRequired = 'Please select a breed.';
+const String pupBreedSaved = 'Breed saved successfully!';
+const String pupBreedLoadError = 'Unable to load dog breeds. Please try again.';
+
 // Common actions
 const String continueButtonText = 'Continue';
+const String savingButtonText = 'Please wait...';
 const String retryButtonText = 'Retry';
 
 // Signup messages
@@ -39,8 +54,14 @@ const String signupRestoreError = 'Unable to restore your signup progress.';
 const String signupSaveError =
     'Unable to save your progress. Please try again.';
 
-String pupNameSuccess(String name) => 'Nice to meet you, $name!';
+// Common selection content
+const String dropdownHint = 'Select an option';
+const String dropdownSearchHint = 'Search...';
+const String dropdownNoResults = 'No matching results';
 
 // Image paths
 const String iconRoundPath = 'assets/images/icon_round.png';
 const String logoPath = 'assets/images/bork-logo.png';
+
+// Data paths
+const String dogBreedsAssetPath = 'assets/data/dog_breeds.json';

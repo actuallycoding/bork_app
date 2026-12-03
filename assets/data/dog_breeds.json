@@ -1,0 +1,3169 @@
+[
+  {
+    "value": "affenpinscher",
+    "label": "Affenpinscher",
+    "aliases": []
+  },
+  {
+    "value": "afghan_hound",
+    "label": "Afghan Hound",
+    "aliases": []
+  },
+  {
+    "value": "aidi",
+    "label": "Aidi",
+    "aliases": [
+      "Atlas Mountain Dog"
+    ]
+  },
+  {
+    "value": "airedale_terrier",
+    "label": "Airedale Terrier",
+    "aliases": [
+      "Airedale"
+    ]
+  },
+  {
+    "value": "akita",
+    "label": "Akita",
+    "aliases": [
+      "American Akita"
+    ]
+  },
+  {
+    "value": "akita_inu",
+    "label": "Akita Inu",
+    "aliases": [
+      "Japanese Akita",
+      "Akita Ken"
+    ]
+  },
+  {
+    "value": "aksaray_malaklisi",
+    "label": "Aksaray Malaklisi",
+    "aliases": []
+  },
+  {
+    "value": "alaskan_husky",
+    "label": "Alaskan Husky",
+    "aliases": []
+  },
+  {
+    "value": "alaskan_klee_kai",
+    "label": "Alaskan Klee Kai",
+    "aliases": [
+      "Klee Kai"
+    ]
+  },
+  {
+    "value": "alaskan_malamute",
+    "label": "Alaskan Malamute",
+    "aliases": [
+      "Malamute",
+      "Mal"
+    ]
+  },
+  {
+    "value": "alpine_dachsbracke",
+    "label": "Alpine Dachsbracke",
+    "aliases": []
+  },
+  {
+    "value": "american_bulldog",
+    "label": "American Bulldog",
+    "aliases": []
+  },
+  {
+    "value": "american_bully",
+    "label": "American Bully",
+    "aliases": [
+      "Bully"
+    ]
+  },
+  {
+    "value": "american_cocker_spaniel",
+    "label": "American Cocker Spaniel",
+    "aliases": [
+      "Cocker Spaniel (American)"
+    ]
+  },
+  {
+    "value": "american_english_coonhound",
+    "label": "American English Coonhound",
+    "aliases": [
+      "Redtick Coonhound"
+    ]
+  },
+  {
+    "value": "american_eskimo_dog",
+    "label": "American Eskimo Dog",
+    "aliases": [
+      "Eskie"
+    ]
+  },
+  {
+    "value": "american_foxhound",
+    "label": "American Foxhound",
+    "aliases": []
+  },
+  {
+    "value": "american_hairless_terrier",
+    "label": "American Hairless Terrier",
+    "aliases": []
+  },
+  {
+    "value": "american_leopard_hound",
+    "label": "American Leopard Hound",
+    "aliases": []
+  },
+  {
+    "value": "american_pit_bull_terrier",
+    "label": "American Pit Bull Terrier",
+    "aliases": [
+      "Pit Bull",
+      "APBT",
+      "Pitbull"
+    ]
+  },
+  {
+    "value": "american_staffordshire_terrier",
+    "label": "American Staffordshire Terrier",
+    "aliases": [
+      "AmStaff"
+    ]
+  },
+  {
+    "value": "american_staghound",
+    "label": "American Staghound",
+    "aliases": []
+  },
+  {
+    "value": "american_water_spaniel",
+    "label": "American Water Spaniel",
+    "aliases": []
+  },
+  {
+    "value": "anatolian_shepherd_dog",
+    "label": "Anatolian Shepherd Dog",
+    "aliases": [
+      "Anatolian Shepherd"
+    ]
+  },
+  {
+    "value": "andalusian_podenco",
+    "label": "Andalusian Podenco",
+    "aliases": [
+      "Podenco Andaluz"
+    ]
+  },
+  {
+    "value": "anglo_francais_de_petite_venerie",
+    "label": "Anglo-Francais de Petite Venerie",
+    "aliases": [
+      "Anglo-Français de Petite Vénerie"
+    ]
+  },
+  {
+    "value": "appenzeller_sennenhund",
+    "label": "Appenzeller Sennenhund",
+    "aliases": [
+      "Appenzeller Mountain Dog"
+    ]
+  },
+  {
+    "value": "ariege_pointer",
+    "label": "Ariege Pointer",
+    "aliases": [
+      "Braque de l'Ariege"
+    ]
+  },
+  {
+    "value": "ariegeois",
+    "label": "Ariegeois",
+    "aliases": []
+  },
+  {
+    "value": "armenian_gampr",
+    "label": "Armenian Gampr",
+    "aliases": [
+      "Gampr"
+    ]
+  },
+  {
+    "value": "aussiedoodle",
+    "label": "Aussiedoodle",
+    "aliases": [
+      "Aussiepoo",
+      "Australian Shepherd Poodle Mix"
+    ]
+  },
+  {
+    "value": "australian_cattle_dog",
+    "label": "Australian Cattle Dog",
+    "aliases": [
+      "Blue Heeler",
+      "Red Heeler",
+      "Queensland Heeler",
+      "ACD"
+    ]
+  },
+  {
+    "value": "australian_cobberdog",
+    "label": "Australian Cobberdog",
+    "aliases": [
+      "Cobberdog"
+    ]
+  },
+  {
+    "value": "australian_kelpie",
+    "label": "Australian Kelpie",
+    "aliases": [
+      "Kelpie"
+    ]
+  },
+  {
+    "value": "australian_koolie",
+    "label": "Australian Koolie",
+    "aliases": [
+      "Koolie"
+    ]
+  },
+  {
+    "value": "australian_labradoodle",
+    "label": "Australian Labradoodle",
+    "aliases": []
+  },
+  {
+    "value": "australian_shepherd",
+    "label": "Australian Shepherd",
+    "aliases": [
+      "Aussie"
+    ]
+  },
+  {
+    "value": "australian_stumpy_tail_cattle_dog",
+    "label": "Australian Stumpy Tail Cattle Dog",
+    "aliases": []
+  },
+  {
+    "value": "australian_terrier",
+    "label": "Australian Terrier",
+    "aliases": []
+  },
+  {
+    "value": "austrian_black_and_tan_hound",
+    "label": "Austrian Black and Tan Hound",
+    "aliases": [
+      "Brandlbracke"
+    ]
+  },
+  {
+    "value": "austrian_pinscher",
+    "label": "Austrian Pinscher",
+    "aliases": []
+  },
+  {
+    "value": "azawakh",
+    "label": "Azawakh",
+    "aliases": []
+  },
+  {
+    "value": "bakhmull",
+    "label": "Bakhmull",
+    "aliases": []
+  },
+  {
+    "value": "banjara_hound",
+    "label": "Banjara Hound",
+    "aliases": []
+  },
+  {
+    "value": "bankhar_dog",
+    "label": "Bankhar Dog",
+    "aliases": []
+  },
+  {
+    "value": "barbet",
+    "label": "Barbet",
+    "aliases": [
+      "French Water Dog"
+    ]
+  },
+  {
+    "value": "basenji",
+    "label": "Basenji",
+    "aliases": []
+  },
+  {
+    "value": "basque_shepherd_dog",
+    "label": "Basque Shepherd Dog",
+    "aliases": []
+  },
+  {
+    "value": "basset_artesien_normand",
+    "label": "Basset Artesien Normand",
+    "aliases": []
+  },
+  {
+    "value": "basset_bleu_de_gascogne",
+    "label": "Basset Bleu de Gascogne",
+    "aliases": []
+  },
+  {
+    "value": "basset_fauve_de_bretagne",
+    "label": "Basset Fauve de Bretagne",
+    "aliases": []
+  },
+  {
+    "value": "basset_hound",
+    "label": "Basset Hound",
+    "aliases": [
+      "Basset"
+    ]
+  },
+  {
+    "value": "bavarian_mountain_scent_hound",
+    "label": "Bavarian Mountain Scent Hound",
+    "aliases": [
+      "Bavarian Mountain Hound"
+    ]
+  },
+  {
+    "value": "beagle",
+    "label": "Beagle",
+    "aliases": []
+  },
+  {
+    "value": "beagle_harrier",
+    "label": "Beagle Harrier",
+    "aliases": []
+  },
+  {
+    "value": "bearded_collie",
+    "label": "Bearded Collie",
+    "aliases": [
+      "Beardie"
+    ]
+  },
+  {
+    "value": "beauceron",
+    "label": "Beauceron",
+    "aliases": []
+  },
+  {
+    "value": "bedlington_terrier",
+    "label": "Bedlington Terrier",
+    "aliases": []
+  },
+  {
+    "value": "belgian_laekenois",
+    "label": "Belgian Laekenois",
+    "aliases": [
+      "Laekenois"
+    ]
+  },
+  {
+    "value": "belgian_malinois",
+    "label": "Belgian Malinois",
+    "aliases": [
+      "Malinois",
+      "Mal",
+      "Belgian Shepherd Malinois"
+    ]
+  },
+  {
+    "value": "belgian_sheepdog",
+    "label": "Belgian Sheepdog",
+    "aliases": [
+      "Groenendael",
+      "Belgian Shepherd Groenendael"
+    ]
+  },
+  {
+    "value": "belgian_tervuren",
+    "label": "Belgian Tervuren",
+    "aliases": [
+      "Tervuren",
+      "Belgian Shepherd Tervuren"
+    ]
+  },
+  {
+    "value": "bergamasco_sheepdog",
+    "label": "Bergamasco Sheepdog",
+    "aliases": [
+      "Bergamasco"
+    ]
+  },
+  {
+    "value": "berger_picard",
+    "label": "Berger Picard",
+    "aliases": [
+      "Picardy Shepherd"
+    ]
+  },
+  {
+    "value": "bernedoodle",
+    "label": "Bernedoodle",
+    "aliases": [
+      "Bernese Mountain Dog Poodle Mix"
+    ]
+  },
+  {
+    "value": "bernese_mountain_dog",
+    "label": "Bernese Mountain Dog",
+    "aliases": [
+      "Berner",
+      "BMD"
+    ]
+  },
+  {
+    "value": "bichon_frise",
+    "label": "Bichon Frise",
+    "aliases": [
+      "Bichon",
+      "Bichon Frisé"
+    ]
+  },
+  {
+    "value": "bichpoo",
+    "label": "Bichpoo",
+    "aliases": [
+      "Poochon",
+      "Bichon Poodle Mix"
+    ]
+  },
+  {
+    "value": "biewer_terrier",
+    "label": "Biewer Terrier",
+    "aliases": [
+      "Biewer"
+    ]
+  },
+  {
+    "value": "billy",
+    "label": "Billy",
+    "aliases": []
+  },
+  {
+    "value": "black_and_tan_coonhound",
+    "label": "Black and Tan Coonhound",
+    "aliases": []
+  },
+  {
+    "value": "black_and_tan_virginia_foxhound",
+    "label": "Black and Tan Virginia Foxhound",
+    "aliases": []
+  },
+  {
+    "value": "black_mouth_cur",
+    "label": "Black Mouth Cur",
+    "aliases": []
+  },
+  {
+    "value": "black_russian_terrier",
+    "label": "Black Russian Terrier",
+    "aliases": [
+      "BRT"
+    ]
+  },
+  {
+    "value": "bloodhound",
+    "label": "Bloodhound",
+    "aliases": []
+  },
+  {
+    "value": "blue_lacy",
+    "label": "Blue Lacy",
+    "aliases": []
+  },
+  {
+    "value": "bluetick_coonhound",
+    "label": "Bluetick Coonhound",
+    "aliases": []
+  },
+  {
+    "value": "boerboel",
+    "label": "Boerboel",
+    "aliases": [
+      "South African Mastiff"
+    ]
+  },
+  {
+    "value": "bohemian_shepherd",
+    "label": "Bohemian Shepherd",
+    "aliases": [
+      "Chodsky Pes",
+      "Chodský pes"
+    ]
+  },
+  {
+    "value": "bolognese",
+    "label": "Bolognese",
+    "aliases": []
+  },
+  {
+    "value": "borador",
+    "label": "Borador",
+    "aliases": [
+      "Border Collie Labrador Mix"
+    ]
+  },
+  {
+    "value": "border_collie",
+    "label": "Border Collie",
+    "aliases": [
+      "BC"
+    ]
+  },
+  {
+    "value": "border_terrier",
+    "label": "Border Terrier",
+    "aliases": []
+  },
+  {
+    "value": "bordoodle",
+    "label": "Bordoodle",
+    "aliases": [
+      "Borderdoodle",
+      "Border Collie Poodle Mix"
+    ]
+  },
+  {
+    "value": "borzoi",
+    "label": "Borzoi",
+    "aliases": [
+      "Russian Wolfhound"
+    ]
+  },
+  {
+    "value": "bosnian_coarse_haired_hound",
+    "label": "Bosnian Coarse-haired Hound",
+    "aliases": [
+      "Barak"
+    ]
+  },
+  {
+    "value": "boston_terrier",
+    "label": "Boston Terrier",
+    "aliases": [
+      "Boston"
+    ]
+  },
+  {
+    "value": "bouvier_des_flandres",
+    "label": "Bouvier des Flandres",
+    "aliases": [
+      "Bouvier"
+    ]
+  },
+  {
+    "value": "boxador",
+    "label": "Boxador",
+    "aliases": [
+      "Boxer Labrador Mix"
+    ]
+  },
+  {
+    "value": "boxer",
+    "label": "Boxer",
+    "aliases": []
+  },
+  {
+    "value": "boykin_spaniel",
+    "label": "Boykin Spaniel",
+    "aliases": []
+  },
+  {
+    "value": "bracco_italiano",
+    "label": "Bracco Italiano",
+    "aliases": [
+      "Italian Pointer"
+    ]
+  },
+  {
+    "value": "braque_dauvergne",
+    "label": "Braque d'Auvergne",
+    "aliases": []
+  },
+  {
+    "value": "braque_du_bourbonnais",
+    "label": "Braque du Bourbonnais",
+    "aliases": []
+  },
+  {
+    "value": "braque_francais_gascogne",
+    "label": "Braque Francais Gascogne",
+    "aliases": [
+      "Braque Français Type Gascogne"
+    ]
+  },
+  {
+    "value": "braque_francais_pyrenean",
+    "label": "Braque Francais Pyrenean",
+    "aliases": [
+      "Braque Français Type Pyrénées"
+    ]
+  },
+  {
+    "value": "brazilian_terrier",
+    "label": "Brazilian Terrier",
+    "aliases": [
+      "Fox Paulistinha"
+    ]
+  },
+  {
+    "value": "briard",
+    "label": "Briard",
+    "aliases": []
+  },
+  {
+    "value": "brittany",
+    "label": "Brittany",
+    "aliases": [
+      "Brittany Spaniel"
+    ]
+  },
+  {
+    "value": "broholmer",
+    "label": "Broholmer",
+    "aliases": [
+      "Danish Mastiff"
+    ]
+  },
+  {
+    "value": "brussels_griffon",
+    "label": "Brussels Griffon",
+    "aliases": [
+      "Griffon Bruxellois"
+    ]
+  },
+  {
+    "value": "bull_terrier",
+    "label": "Bull Terrier",
+    "aliases": [
+      "English Bull Terrier"
+    ]
+  },
+  {
+    "value": "bulldog",
+    "label": "Bulldog",
+    "aliases": [
+      "English Bulldog",
+      "British Bulldog"
+    ]
+  },
+  {
+    "value": "bullmastiff",
+    "label": "Bullmastiff",
+    "aliases": []
+  },
+  {
+    "value": "bully_kutta",
+    "label": "Bully Kutta",
+    "aliases": [
+      "Pakistani Mastiff"
+    ]
+  },
+  {
+    "value": "ca_de_bestiar",
+    "label": "Ca de Bestiar",
+    "aliases": [
+      "Majorca Shepherd Dog"
+    ]
+  },
+  {
+    "value": "ca_de_bou",
+    "label": "Ca de Bou",
+    "aliases": [
+      "Majorca Mastiff",
+      "Perro de Presa Mallorquin"
+    ]
+  },
+  {
+    "value": "cairn_terrier",
+    "label": "Cairn Terrier",
+    "aliases": []
+  },
+  {
+    "value": "canaan_dog",
+    "label": "Canaan Dog",
+    "aliases": []
+  },
+  {
+    "value": "canadian_eskimo_dog",
+    "label": "Canadian Eskimo Dog",
+    "aliases": [
+      "Canadian Inuit Dog",
+      "Qimmiq"
+    ]
+  },
+  {
+    "value": "cane_corso",
+    "label": "Cane Corso",
+    "aliases": [
+      "Italian Mastiff"
+    ]
+  },
+  {
+    "value": "cao_de_castro_laboreiro",
+    "label": "Cao de Castro Laboreiro",
+    "aliases": [
+      "Castro Laboreiro Dog"
+    ]
+  },
+  {
+    "value": "cao_de_gado_transmontano",
+    "label": "Cao de Gado Transmontano",
+    "aliases": [
+      "Transmontano Mastiff"
+    ]
+  },
+  {
+    "value": "cardigan_welsh_corgi",
+    "label": "Cardigan Welsh Corgi",
+    "aliases": [
+      "Cardigan Corgi",
+      "Corgi"
+    ]
+  },
+  {
+    "value": "carolina_dog",
+    "label": "Carolina Dog",
+    "aliases": [
+      "American Dingo"
+    ]
+  },
+  {
+    "value": "catahoula_leopard_dog",
+    "label": "Catahoula Leopard Dog",
+    "aliases": [
+      "Catahoula"
+    ]
+  },
+  {
+    "value": "catalan_sheepdog",
+    "label": "Catalan Sheepdog",
+    "aliases": [
+      "Gos d'Atura Català"
+    ]
+  },
+  {
+    "value": "caucasian_shepherd_dog",
+    "label": "Caucasian Shepherd Dog",
+    "aliases": [
+      "Caucasian Ovcharka",
+      "Caucasian Mountain Dog"
+    ]
+  },
+  {
+    "value": "cavachon",
+    "label": "Cavachon",
+    "aliases": [
+      "Cavalier Bichon Mix"
+    ]
+  },
+  {
+    "value": "cavalier_king_charles_spaniel",
+    "label": "Cavalier King Charles Spaniel",
+    "aliases": [
+      "Cavalier",
+      "CKCS",
+      "Cav"
+    ]
+  },
+  {
+    "value": "cavapoo",
+    "label": "Cavapoo",
+    "aliases": [
+      "Cavoodle",
+      "Cavalier Poodle Mix"
+    ]
+  },
+  {
+    "value": "central_asian_shepherd_dog",
+    "label": "Central Asian Shepherd Dog",
+    "aliases": [
+      "Alabai",
+      "Central Asian Ovcharka"
+    ]
+  },
+  {
+    "value": "cesky_terrier",
+    "label": "Cesky Terrier",
+    "aliases": [
+      "Český Terrier"
+    ]
+  },
+  {
+    "value": "chesapeake_bay_retriever",
+    "label": "Chesapeake Bay Retriever",
+    "aliases": [
+      "Chessie"
+    ]
+  },
+  {
+    "value": "chihuahua",
+    "label": "Chihuahua",
+    "aliases": [
+      "Chi"
+    ]
+  },
+  {
+    "value": "chilean_terrier",
+    "label": "Chilean Terrier",
+    "aliases": []
+  },
+  {
+    "value": "chinese_chongqing_dog",
+    "label": "Chinese Chongqing Dog",
+    "aliases": [
+      "Chongqing Dog"
+    ]
+  },
+  {
+    "value": "chinese_crested",
+    "label": "Chinese Crested",
+    "aliases": [
+      "Chinese Crested Dog",
+      "Powderpuff"
+    ]
+  },
+  {
+    "value": "chinese_shar_pei",
+    "label": "Chinese Shar-Pei",
+    "aliases": [
+      "Shar Pei",
+      "Shar-Pei"
+    ]
+  },
+  {
+    "value": "chinook",
+    "label": "Chinook",
+    "aliases": []
+  },
+  {
+    "value": "chippiparai",
+    "label": "Chippiparai",
+    "aliases": []
+  },
+  {
+    "value": "chiweenie",
+    "label": "Chiweenie",
+    "aliases": [
+      "Chihuahua Dachshund Mix"
+    ]
+  },
+  {
+    "value": "chorkie",
+    "label": "Chorkie",
+    "aliases": [
+      "Chihuahua Yorkie Mix"
+    ]
+  },
+  {
+    "value": "chortai",
+    "label": "Chortai",
+    "aliases": [
+      "Chortaj"
+    ]
+  },
+  {
+    "value": "chow_chow",
+    "label": "Chow Chow",
+    "aliases": [
+      "Chow"
+    ]
+  },
+  {
+    "value": "chug",
+    "label": "Chug",
+    "aliases": [
+      "Chihuahua Pug Mix"
+    ]
+  },
+  {
+    "value": "cimarron_uruguayo",
+    "label": "Cimarron Uruguayo",
+    "aliases": [
+      "Cimarrón Uruguayo"
+    ]
+  },
+  {
+    "value": "cirneco_delletna",
+    "label": "Cirneco dell'Etna",
+    "aliases": []
+  },
+  {
+    "value": "clumber_spaniel",
+    "label": "Clumber Spaniel",
+    "aliases": []
+  },
+  {
+    "value": "cockapoo",
+    "label": "Cockapoo",
+    "aliases": [
+      "Spoodle",
+      "Cocker Spaniel Poodle Mix"
+    ]
+  },
+  {
+    "value": "collie",
+    "label": "Collie",
+    "aliases": [
+      "Rough Collie",
+      "Smooth Collie",
+      "Long Haired Collie",
+      "Short Haired Collie"
+    ]
+  },
+  {
+    "value": "continental_bulldog",
+    "label": "Continental Bulldog",
+    "aliases": []
+  },
+  {
+    "value": "corgipoo",
+    "label": "Corgipoo",
+    "aliases": [
+      "Corgi Poodle Mix"
+    ]
+  },
+  {
+    "value": "coton_de_tulear",
+    "label": "Coton de Tulear",
+    "aliases": [
+      "Coton",
+      "Coton de Tuléar"
+    ]
+  },
+  {
+    "value": "croatian_sheepdog",
+    "label": "Croatian Sheepdog",
+    "aliases": [
+      "Hrvatski ovčar"
+    ]
+  },
+  {
+    "value": "curly_coated_retriever",
+    "label": "Curly-Coated Retriever",
+    "aliases": [
+      "Curly Coated Retriever"
+    ]
+  },
+  {
+    "value": "cursinu",
+    "label": "Cursinu",
+    "aliases": [
+      "Corsican Dog"
+    ]
+  },
+  {
+    "value": "czechoslovakian_wolfdog",
+    "label": "Czechoslovakian Wolfdog",
+    "aliases": [
+      "Czechoslovakian Vlcak",
+      "CSV"
+    ]
+  },
+  {
+    "value": "dachshund",
+    "label": "Dachshund",
+    "aliases": [
+      "Doxie",
+      "Sausage Dog",
+      "Weiner Dog",
+      "Wiener Dog",
+      "Miniature Dachshund"
+    ]
+  },
+  {
+    "value": "dalmadoodle",
+    "label": "Dalmadoodle",
+    "aliases": [
+      "Dalmatian Poodle Mix"
+    ]
+  },
+  {
+    "value": "dalmatian",
+    "label": "Dalmatian",
+    "aliases": []
+  },
+  {
+    "value": "dandie_dinmont_terrier",
+    "label": "Dandie Dinmont Terrier",
+    "aliases": []
+  },
+  {
+    "value": "danish_swedish_farmdog",
+    "label": "Danish-Swedish Farmdog",
+    "aliases": [
+      "Dansk-svensk gårdshund"
+    ]
+  },
+  {
+    "value": "doberman_pinscher",
+    "label": "Doberman Pinscher",
+    "aliases": [
+      "Dobermann",
+      "Doberman",
+      "Dobe"
+    ]
+  },
+  {
+    "value": "dogo_argentino",
+    "label": "Dogo Argentino",
+    "aliases": [
+      "Argentine Mastiff"
+    ]
+  },
+  {
+    "value": "dogue_de_bordeaux",
+    "label": "Dogue de Bordeaux",
+    "aliases": [
+      "French Mastiff"
+    ]
+  },
+  {
+    "value": "double_doodle",
+    "label": "Double Doodle",
+    "aliases": []
+  },
+  {
+    "value": "doxiepoo",
+    "label": "Doxiepoo",
+    "aliases": [
+      "Dachshund Poodle Mix"
+    ]
+  },
+  {
+    "value": "drentsche_patrijshond",
+    "label": "Drentsche Patrijshond",
+    "aliases": [
+      "Dutch Partridge Dog"
+    ]
+  },
+  {
+    "value": "drever",
+    "label": "Drever",
+    "aliases": [
+      "Swedish Dachsbracke"
+    ]
+  },
+  {
+    "value": "dunker",
+    "label": "Dunker",
+    "aliases": [
+      "Norwegian Hound"
+    ]
+  },
+  {
+    "value": "dutch_shepherd",
+    "label": "Dutch Shepherd",
+    "aliases": [
+      "Hollandse Herder"
+    ]
+  },
+  {
+    "value": "dutch_smoushond",
+    "label": "Dutch Smoushond",
+    "aliases": []
+  },
+  {
+    "value": "east_european_shepherd",
+    "label": "East European Shepherd",
+    "aliases": [
+      "VEO"
+    ]
+  },
+  {
+    "value": "east_siberian_laika",
+    "label": "East Siberian Laika",
+    "aliases": []
+  },
+  {
+    "value": "english_cocker_spaniel",
+    "label": "English Cocker Spaniel",
+    "aliases": [
+      "Cocker Spaniel"
+    ]
+  },
+  {
+    "value": "english_foxhound",
+    "label": "English Foxhound",
+    "aliases": []
+  },
+  {
+    "value": "english_setter",
+    "label": "English Setter",
+    "aliases": []
+  },
+  {
+    "value": "english_shepherd",
+    "label": "English Shepherd",
+    "aliases": []
+  },
+  {
+    "value": "english_springer_spaniel",
+    "label": "English Springer Spaniel",
+    "aliases": [
+      "Springer Spaniel"
+    ]
+  },
+  {
+    "value": "english_toy_spaniel",
+    "label": "English Toy Spaniel",
+    "aliases": [
+      "King Charles Spaniel"
+    ]
+  },
+  {
+    "value": "english_toy_terrier",
+    "label": "English Toy Terrier",
+    "aliases": [
+      "Black and Tan Toy Terrier"
+    ]
+  },
+  {
+    "value": "entlebucher_mountain_dog",
+    "label": "Entlebucher Mountain Dog",
+    "aliases": [
+      "Entlebucher Sennenhund"
+    ]
+  },
+  {
+    "value": "estonian_hound",
+    "label": "Estonian Hound",
+    "aliases": []
+  },
+  {
+    "value": "estrela_mountain_dog",
+    "label": "Estrela Mountain Dog",
+    "aliases": [
+      "Cão da Serra da Estrela"
+    ]
+  },
+  {
+    "value": "eurasier",
+    "label": "Eurasier",
+    "aliases": []
+  },
+  {
+    "value": "eurohound",
+    "label": "Eurohound",
+    "aliases": []
+  },
+  {
+    "value": "field_spaniel",
+    "label": "Field Spaniel",
+    "aliases": []
+  },
+  {
+    "value": "fila_brasileiro",
+    "label": "Fila Brasileiro",
+    "aliases": [
+      "Brazilian Mastiff"
+    ]
+  },
+  {
+    "value": "finnish_hound",
+    "label": "Finnish Hound",
+    "aliases": [
+      "Suomenajokoira"
+    ]
+  },
+  {
+    "value": "finnish_lapphund",
+    "label": "Finnish Lapphund",
+    "aliases": [
+      "Lapphund"
+    ]
+  },
+  {
+    "value": "finnish_spitz",
+    "label": "Finnish Spitz",
+    "aliases": [
+      "Suomenpystykorva"
+    ]
+  },
+  {
+    "value": "flat_coated_retriever",
+    "label": "Flat-Coated Retriever",
+    "aliases": [
+      "Flatcoat"
+    ]
+  },
+  {
+    "value": "french_bulldog",
+    "label": "French Bulldog",
+    "aliases": [
+      "Frenchie"
+    ]
+  },
+  {
+    "value": "french_spaniel",
+    "label": "French Spaniel",
+    "aliases": [
+      "Epagneul Français"
+    ]
+  },
+  {
+    "value": "french_tricolour_hound",
+    "label": "French Tricolour Hound",
+    "aliases": []
+  },
+  {
+    "value": "french_white_and_black_hound",
+    "label": "French White and Black Hound",
+    "aliases": []
+  },
+  {
+    "value": "french_white_and_orange_hound",
+    "label": "French White and Orange Hound",
+    "aliases": []
+  },
+  {
+    "value": "frenchton",
+    "label": "Frenchton",
+    "aliases": [
+      "French Bulldog Boston Terrier Mix"
+    ]
+  },
+  {
+    "value": "galgo_espanol",
+    "label": "Galgo Espanol",
+    "aliases": [
+      "Galgo",
+      "Spanish Greyhound"
+    ]
+  },
+  {
+    "value": "galician_shepherd_dog",
+    "label": "Galician Shepherd Dog",
+    "aliases": [
+      "Can de Palleiro"
+    ]
+  },
+  {
+    "value": "garafian_shepherd",
+    "label": "Garafian Shepherd",
+    "aliases": []
+  },
+  {
+    "value": "gascon_saintongeois",
+    "label": "Gascon Saintongeois",
+    "aliases": []
+  },
+  {
+    "value": "german_hound",
+    "label": "German Hound",
+    "aliases": [
+      "Deutsche Bracke"
+    ]
+  },
+  {
+    "value": "german_longhaired_pointer",
+    "label": "German Longhaired Pointer",
+    "aliases": [
+      "GLP"
+    ]
+  },
+  {
+    "value": "german_pinscher",
+    "label": "German Pinscher",
+    "aliases": []
+  },
+  {
+    "value": "german_shepherd_dog",
+    "label": "German Shepherd Dog",
+    "aliases": [
+      "German Shepherd",
+      "GSD",
+      "Alsatian"
+    ]
+  },
+  {
+    "value": "german_shorthaired_pointer",
+    "label": "German Shorthaired Pointer",
+    "aliases": [
+      "GSP"
+    ]
+  },
+  {
+    "value": "german_spitz",
+    "label": "German Spitz",
+    "aliases": [
+      "Deutscher Spitz",
+      "Kleinspitz",
+      "Mittelspitz",
+      "Miniature German Spitz",
+      "Medium German Spitz"
+    ]
+  },
+  {
+    "value": "german_wirehaired_pointer",
+    "label": "German Wirehaired Pointer",
+    "aliases": [
+      "GWP"
+    ]
+  },
+  {
+    "value": "giant_schnauzer",
+    "label": "Giant Schnauzer",
+    "aliases": []
+  },
+  {
+    "value": "glen_of_imaal_terrier",
+    "label": "Glen of Imaal Terrier",
+    "aliases": []
+  },
+  {
+    "value": "goberian",
+    "label": "Goberian",
+    "aliases": [
+      "Golden Retriever Husky Mix"
+    ]
+  },
+  {
+    "value": "goldador",
+    "label": "Goldador",
+    "aliases": [
+      "Golden Retriever Labrador Mix"
+    ]
+  },
+  {
+    "value": "golden_retriever",
+    "label": "Golden Retriever",
+    "aliases": [
+      "Goldie",
+      "Golden"
+    ]
+  },
+  {
+    "value": "goldendoodle",
+    "label": "Goldendoodle",
+    "aliases": [
+      "Groodle",
+      "Golden Retriever Poodle Mix"
+    ]
+  },
+  {
+    "value": "gordon_setter",
+    "label": "Gordon Setter",
+    "aliases": []
+  },
+  {
+    "value": "grand_anglo_francais_blanc_et_noir",
+    "label": "Grand Anglo-Francais Blanc et Noir",
+    "aliases": []
+  },
+  {
+    "value": "grand_anglo_francais_blanc_et_orange",
+    "label": "Grand Anglo-Francais Blanc et Orange",
+    "aliases": []
+  },
+  {
+    "value": "grand_anglo_francais_tricolore",
+    "label": "Grand Anglo-Francais Tricolore",
+    "aliases": [
+      "Great Anglo-French Tricolour Hound"
+    ]
+  },
+  {
+    "value": "grand_basset_griffon_vendeen",
+    "label": "Grand Basset Griffon Vendeen",
+    "aliases": [
+      "GBGV",
+      "Grand Basset Griffon Vendéen"
+    ]
+  },
+  {
+    "value": "grand_bleu_de_gascogne",
+    "label": "Grand Bleu de Gascogne",
+    "aliases": []
+  },
+  {
+    "value": "grand_griffon_vendeen",
+    "label": "Grand Griffon Vendeen",
+    "aliases": [
+      "Grand Griffon Vendéen"
+    ]
+  },
+  {
+    "value": "great_dane",
+    "label": "Great Dane",
+    "aliases": [
+      "Deutsche Dogge"
+    ]
+  },
+  {
+    "value": "great_pyrenees",
+    "label": "Great Pyrenees",
+    "aliases": [
+      "Pyrenean Mountain Dog",
+      "Pyr"
+    ]
+  },
+  {
+    "value": "greater_swiss_mountain_dog",
+    "label": "Greater Swiss Mountain Dog",
+    "aliases": [
+      "Swissy"
+    ]
+  },
+  {
+    "value": "greek_shepherd",
+    "label": "Greek Shepherd",
+    "aliases": []
+  },
+  {
+    "value": "greenland_dog",
+    "label": "Greenland Dog",
+    "aliases": []
+  },
+  {
+    "value": "greyhound",
+    "label": "Greyhound",
+    "aliases": []
+  },
+  {
+    "value": "griffon_belge",
+    "label": "Griffon Belge",
+    "aliases": [
+      "Belgian Griffon"
+    ]
+  },
+  {
+    "value": "griffon_bleu_de_gascogne",
+    "label": "Griffon Bleu de Gascogne",
+    "aliases": []
+  },
+  {
+    "value": "griffon_fauve_de_bretagne",
+    "label": "Griffon Fauve de Bretagne",
+    "aliases": []
+  },
+  {
+    "value": "griffon_nivernais",
+    "label": "Griffon Nivernais",
+    "aliases": []
+  },
+  {
+    "value": "hamiltonstovare",
+    "label": "Hamiltonstovare",
+    "aliases": [
+      "Hamilton Hound",
+      "Hamiltonstövare"
+    ]
+  },
+  {
+    "value": "hanoverian_scenthound",
+    "label": "Hanoverian Scenthound",
+    "aliases": [
+      "Hanoverian Hound"
+    ]
+  },
+  {
+    "value": "harrier",
+    "label": "Harrier",
+    "aliases": []
+  },
+  {
+    "value": "havanese",
+    "label": "Havanese",
+    "aliases": []
+  },
+  {
+    "value": "havapoo",
+    "label": "Havapoo",
+    "aliases": [
+      "Havanese Poodle Mix"
+    ]
+  },
+  {
+    "value": "hellenic_hound",
+    "label": "Hellenic Hound",
+    "aliases": [
+      "Greek Harehound"
+    ]
+  },
+  {
+    "value": "himalayan_sheepdog",
+    "label": "Himalayan Sheepdog",
+    "aliases": [
+      "Bhote Kukur"
+    ]
+  },
+  {
+    "value": "hmong_bobtail_dog",
+    "label": "Hmong Bobtail Dog",
+    "aliases": []
+  },
+  {
+    "value": "hokkaido",
+    "label": "Hokkaido",
+    "aliases": [
+      "Ainu Dog"
+    ]
+  },
+  {
+    "value": "hortaya_borzaya",
+    "label": "Hortaya Borzaya",
+    "aliases": []
+  },
+  {
+    "value": "hovawart",
+    "label": "Hovawart",
+    "aliases": []
+  },
+  {
+    "value": "hungarian_greyhound",
+    "label": "Hungarian Greyhound",
+    "aliases": [
+      "Magyar Agár"
+    ]
+  },
+  {
+    "value": "huntaway",
+    "label": "Huntaway",
+    "aliases": [
+      "New Zealand Huntaway"
+    ]
+  },
+  {
+    "value": "hygen_hound",
+    "label": "Hygen Hound",
+    "aliases": []
+  },
+  {
+    "value": "ibizan_hound",
+    "label": "Ibizan Hound",
+    "aliases": [
+      "Podenco Ibicenco"
+    ]
+  },
+  {
+    "value": "icelandic_sheepdog",
+    "label": "Icelandic Sheepdog",
+    "aliases": []
+  },
+  {
+    "value": "indian_pariah_dog",
+    "label": "Indian Pariah Dog",
+    "aliases": [
+      "Indie",
+      "Desi Dog"
+    ]
+  },
+  {
+    "value": "irish_red_and_white_setter",
+    "label": "Irish Red and White Setter",
+    "aliases": []
+  },
+  {
+    "value": "irish_setter",
+    "label": "Irish Setter",
+    "aliases": [
+      "Red Setter"
+    ]
+  },
+  {
+    "value": "irish_terrier",
+    "label": "Irish Terrier",
+    "aliases": []
+  },
+  {
+    "value": "irish_water_spaniel",
+    "label": "Irish Water Spaniel",
+    "aliases": []
+  },
+  {
+    "value": "irish_wolfhound",
+    "label": "Irish Wolfhound",
+    "aliases": []
+  },
+  {
+    "value": "istrian_coarse_haired_hound",
+    "label": "Istrian Coarse-haired Hound",
+    "aliases": []
+  },
+  {
+    "value": "istrian_shorthaired_hound",
+    "label": "Istrian Shorthaired Hound",
+    "aliases": []
+  },
+  {
+    "value": "italian_greyhound",
+    "label": "Italian Greyhound",
+    "aliases": [
+      "Iggy",
+      "IG"
+    ]
+  },
+  {
+    "value": "jack_chi",
+    "label": "Jack Chi",
+    "aliases": [
+      "Jack Russell Chihuahua Mix"
+    ]
+  },
+  {
+    "value": "jack_russell_terrier",
+    "label": "Jack Russell Terrier",
+    "aliases": [
+      "JRT",
+      "Jack Russell"
+    ]
+  },
+  {
+    "value": "jackapoo",
+    "label": "Jackapoo",
+    "aliases": [
+      "Jack Russell Poodle Mix"
+    ]
+  },
+  {
+    "value": "jagdterrier",
+    "label": "Jagdterrier",
+    "aliases": [
+      "German Hunting Terrier"
+    ]
+  },
+  {
+    "value": "japanese_chin",
+    "label": "Japanese Chin",
+    "aliases": [
+      "Japanese Spaniel"
+    ]
+  },
+  {
+    "value": "japanese_spitz",
+    "label": "Japanese Spitz",
+    "aliases": [
+      "Nihon Supittsu"
+    ]
+  },
+  {
+    "value": "japanese_terrier",
+    "label": "Japanese Terrier",
+    "aliases": [
+      "Nihon Teria"
+    ]
+  },
+  {
+    "value": "jindo",
+    "label": "Jindo",
+    "aliases": [
+      "Korean Jindo"
+    ]
+  },
+  {
+    "value": "jonangi",
+    "label": "Jonangi",
+    "aliases": []
+  },
+  {
+    "value": "kai_ken",
+    "label": "Kai Ken",
+    "aliases": [
+      "Kai",
+      "Tiger Dog"
+    ]
+  },
+  {
+    "value": "kangal_shepherd_dog",
+    "label": "Kangal Shepherd Dog",
+    "aliases": [
+      "Kangal"
+    ]
+  },
+  {
+    "value": "kanni",
+    "label": "Kanni",
+    "aliases": []
+  },
+  {
+    "value": "karelian_bear_dog",
+    "label": "Karelian Bear Dog",
+    "aliases": []
+  },
+  {
+    "value": "karst_shepherd",
+    "label": "Karst Shepherd",
+    "aliases": []
+  },
+  {
+    "value": "keeshond",
+    "label": "Keeshond",
+    "aliases": [
+      "Wolfspitz"
+    ]
+  },
+  {
+    "value": "kerry_blue_terrier",
+    "label": "Kerry Blue Terrier",
+    "aliases": []
+  },
+  {
+    "value": "kintamani",
+    "label": "Kintamani",
+    "aliases": [
+      "Kintamani Bali Dog"
+    ]
+  },
+  {
+    "value": "kishu_ken",
+    "label": "Kishu Ken",
+    "aliases": [
+      "Kishu"
+    ]
+  },
+  {
+    "value": "kokoni",
+    "label": "Kokoni",
+    "aliases": []
+  },
+  {
+    "value": "kombai",
+    "label": "Kombai",
+    "aliases": [
+      "Combai"
+    ]
+  },
+  {
+    "value": "komondor",
+    "label": "Komondor",
+    "aliases": []
+  },
+  {
+    "value": "kooikerhondje",
+    "label": "Kooikerhondje",
+    "aliases": [
+      "Nederlandse Kooikerhondje"
+    ]
+  },
+  {
+    "value": "kromfohrlander",
+    "label": "Kromfohrlander",
+    "aliases": [
+      "Kromfohrländer"
+    ]
+  },
+  {
+    "value": "kuchi_dog",
+    "label": "Kuchi Dog",
+    "aliases": [
+      "Afghan Shepherd"
+    ]
+  },
+  {
+    "value": "kurdish_mastiff",
+    "label": "Kurdish Mastiff",
+    "aliases": [
+      "Pshdar Dog"
+    ]
+  },
+  {
+    "value": "kuvasz",
+    "label": "Kuvasz",
+    "aliases": []
+  },
+  {
+    "value": "labradoodle",
+    "label": "Labradoodle",
+    "aliases": [
+      "Labrador Poodle Mix"
+    ]
+  },
+  {
+    "value": "labrador_retriever",
+    "label": "Labrador Retriever",
+    "aliases": [
+      "Lab",
+      "Labrador"
+    ]
+  },
+  {
+    "value": "lagotto_romagnolo",
+    "label": "Lagotto Romagnolo",
+    "aliases": [
+      "Lagotto",
+      "Italian Water Dog"
+    ]
+  },
+  {
+    "value": "lakeland_terrier",
+    "label": "Lakeland Terrier",
+    "aliases": []
+  },
+  {
+    "value": "lancashire_heeler",
+    "label": "Lancashire Heeler",
+    "aliases": []
+  },
+  {
+    "value": "landseer",
+    "label": "Landseer",
+    "aliases": []
+  },
+  {
+    "value": "lapponian_herder",
+    "label": "Lapponian Herder",
+    "aliases": [
+      "Lapinporokoira"
+    ]
+  },
+  {
+    "value": "large_munsterlander",
+    "label": "Large Munsterlander",
+    "aliases": [
+      "Large Münsterländer"
+    ]
+  },
+  {
+    "value": "leonberger",
+    "label": "Leonberger",
+    "aliases": [
+      "Leo"
+    ]
+  },
+  {
+    "value": "lhasa_apso",
+    "label": "Lhasa Apso",
+    "aliases": [
+      "Lhasa"
+    ]
+  },
+  {
+    "value": "lhasapoo",
+    "label": "Lhasapoo",
+    "aliases": [
+      "Lhasa Apso Poodle Mix"
+    ]
+  },
+  {
+    "value": "lithuanian_hound",
+    "label": "Lithuanian Hound",
+    "aliases": []
+  },
+  {
+    "value": "lowchen",
+    "label": "Lowchen",
+    "aliases": [
+      "Löwchen",
+      "Little Lion Dog"
+    ]
+  },
+  {
+    "value": "lupo_italiano",
+    "label": "Lupo Italiano",
+    "aliases": []
+  },
+  {
+    "value": "malshi",
+    "label": "Malshi",
+    "aliases": [
+      "Mal-Shi",
+      "Maltese Shih Tzu Mix"
+    ]
+  },
+  {
+    "value": "maltese",
+    "label": "Maltese",
+    "aliases": []
+  },
+  {
+    "value": "maltipoo",
+    "label": "Maltipoo",
+    "aliases": [
+      "Moodle",
+      "Maltese Poodle Mix"
+    ]
+  },
+  {
+    "value": "manchester_terrier",
+    "label": "Manchester Terrier",
+    "aliases": []
+  },
+  {
+    "value": "maneto",
+    "label": "Maneto",
+    "aliases": []
+  },
+  {
+    "value": "maremma_sheepdog",
+    "label": "Maremma Sheepdog",
+    "aliases": [
+      "Maremmano-Abruzzese Sheepdog"
+    ]
+  },
+  {
+    "value": "mastiff",
+    "label": "Mastiff",
+    "aliases": [
+      "English Mastiff"
+    ]
+  },
+  {
+    "value": "miniature_american_shepherd",
+    "label": "Miniature American Shepherd",
+    "aliases": [
+      "Mini American Shepherd",
+      "MAS"
+    ]
+  },
+  {
+    "value": "miniature_australian_shepherd",
+    "label": "Miniature Australian Shepherd",
+    "aliases": [
+      "Mini Aussie"
+    ]
+  },
+  {
+    "value": "miniature_bull_terrier",
+    "label": "Miniature Bull Terrier",
+    "aliases": [
+      "Mini Bull Terrier"
+    ]
+  },
+  {
+    "value": "miniature_pinscher",
+    "label": "Miniature Pinscher",
+    "aliases": [
+      "Min Pin"
+    ]
+  },
+  {
+    "value": "miniature_poodle",
+    "label": "Miniature Poodle",
+    "aliases": [
+      "Mini Poodle"
+    ]
+  },
+  {
+    "value": "miniature_schnauzer",
+    "label": "Miniature Schnauzer",
+    "aliases": [
+      "Mini Schnauzer"
+    ]
+  },
+  {
+    "value": "mixed_breed",
+    "label": "Mixed Breed",
+    "aliases": [
+      "Crossbreed",
+      "Cross Breed",
+      "Mongrel",
+      "Mutt"
+    ]
+  },
+  {
+    "value": "montenegrin_mountain_hound",
+    "label": "Montenegrin Mountain Hound",
+    "aliases": []
+  },
+  {
+    "value": "morkie",
+    "label": "Morkie",
+    "aliases": [
+      "Maltese Yorkie Mix"
+    ]
+  },
+  {
+    "value": "moscow_watchdog",
+    "label": "Moscow Watchdog",
+    "aliases": []
+  },
+  {
+    "value": "mountain_cur",
+    "label": "Mountain Cur",
+    "aliases": []
+  },
+  {
+    "value": "mudhol_hound",
+    "label": "Mudhol Hound",
+    "aliases": [
+      "Caravan Hound"
+    ]
+  },
+  {
+    "value": "mudi",
+    "label": "Mudi",
+    "aliases": []
+  },
+  {
+    "value": "neapolitan_mastiff",
+    "label": "Neapolitan Mastiff",
+    "aliases": [
+      "Mastino Napoletano"
+    ]
+  },
+  {
+    "value": "newfoundland",
+    "label": "Newfoundland",
+    "aliases": [
+      "Newfie",
+      "Newf"
+    ]
+  },
+  {
+    "value": "newfypoo",
+    "label": "Newfypoo",
+    "aliases": [
+      "Newfoundland Poodle Mix"
+    ]
+  },
+  {
+    "value": "norfolk_terrier",
+    "label": "Norfolk Terrier",
+    "aliases": []
+  },
+  {
+    "value": "norrbottenspets",
+    "label": "Norrbottenspets",
+    "aliases": [
+      "Nordic Spitz"
+    ]
+  },
+  {
+    "value": "northern_inuit_dog",
+    "label": "Northern Inuit Dog",
+    "aliases": []
+  },
+  {
+    "value": "norwegian_black_elkhound",
+    "label": "Norwegian Black Elkhound",
+    "aliases": []
+  },
+  {
+    "value": "norwegian_buhund",
+    "label": "Norwegian Buhund",
+    "aliases": []
+  },
+  {
+    "value": "norwegian_elkhound",
+    "label": "Norwegian Elkhound",
+    "aliases": [
+      "Grey Norwegian Elkhound",
+      "Norwegian Elkhound Grey"
+    ]
+  },
+  {
+    "value": "norwegian_lundehund",
+    "label": "Norwegian Lundehund",
+    "aliases": [
+      "Puffin Dog"
+    ]
+  },
+  {
+    "value": "norwich_terrier",
+    "label": "Norwich Terrier",
+    "aliases": []
+  },
+  {
+    "value": "nova_scotia_duck_tolling_retriever",
+    "label": "Nova Scotia Duck Tolling Retriever",
+    "aliases": [
+      "Toller",
+      "NSDTR"
+    ]
+  },
+  {
+    "value": "odis",
+    "label": "Odis",
+    "aliases": []
+  },
+  {
+    "value": "old_english_sheepdog",
+    "label": "Old English Sheepdog",
+    "aliases": [
+      "OES",
+      "Bobtail"
+    ]
+  },
+  {
+    "value": "olde_english_bulldogge",
+    "label": "Olde English Bulldogge",
+    "aliases": []
+  },
+  {
+    "value": "other",
+    "label": "Other",
+    "aliases": [
+      "Other Breed",
+      "Not Listed"
+    ]
+  },
+  {
+    "value": "otterhound",
+    "label": "Otterhound",
+    "aliases": []
+  },
+  {
+    "value": "pachon_navarro",
+    "label": "Pachon Navarro",
+    "aliases": [
+      "Pachón Navarro"
+    ]
+  },
+  {
+    "value": "papillon",
+    "label": "Papillon",
+    "aliases": [
+      "Continental Toy Spaniel",
+      "Phalene",
+      "Phalène"
+    ]
+  },
+  {
+    "value": "parson_russell_terrier",
+    "label": "Parson Russell Terrier",
+    "aliases": [
+      "PRT"
+    ]
+  },
+  {
+    "value": "patterdale_terrier",
+    "label": "Patterdale Terrier",
+    "aliases": []
+  },
+  {
+    "value": "peekapoo",
+    "label": "Peekapoo",
+    "aliases": [
+      "Pekingese Poodle Mix"
+    ]
+  },
+  {
+    "value": "pekingese",
+    "label": "Pekingese",
+    "aliases": [
+      "Peke"
+    ]
+  },
+  {
+    "value": "pembroke_welsh_corgi",
+    "label": "Pembroke Welsh Corgi",
+    "aliases": [
+      "Pembroke Corgi",
+      "Corgi"
+    ]
+  },
+  {
+    "value": "perro_de_presa_canario",
+    "label": "Perro de Presa Canario",
+    "aliases": [
+      "Presa Canario",
+      "Canary Mastiff",
+      "Dogo Canario"
+    ]
+  },
+  {
+    "value": "peruvian_inca_orchid",
+    "label": "Peruvian Inca Orchid",
+    "aliases": [
+      "Peruvian Hairless Dog"
+    ]
+  },
+  {
+    "value": "petit_basset_griffon_vendeen",
+    "label": "Petit Basset Griffon Vendeen",
+    "aliases": [
+      "PBGV",
+      "Petit Basset Griffon Vendéen"
+    ]
+  },
+  {
+    "value": "petit_bleu_de_gascogne",
+    "label": "Petit Bleu de Gascogne",
+    "aliases": []
+  },
+  {
+    "value": "petit_brabancon",
+    "label": "Petit Brabancon",
+    "aliases": [
+      "Petit Brabançon"
+    ]
+  },
+  {
+    "value": "pharaoh_hound",
+    "label": "Pharaoh Hound",
+    "aliases": []
+  },
+  {
+    "value": "phu_quoc_ridgeback",
+    "label": "Phu Quoc Ridgeback",
+    "aliases": [
+      "Phú Quốc Ridgeback"
+    ]
+  },
+  {
+    "value": "plott_hound",
+    "label": "Plott Hound",
+    "aliases": [
+      "Plott"
+    ]
+  },
+  {
+    "value": "podenco_canario",
+    "label": "Podenco Canario",
+    "aliases": [
+      "Canarian Warren Hound"
+    ]
+  },
+  {
+    "value": "pointer",
+    "label": "Pointer",
+    "aliases": [
+      "English Pointer"
+    ]
+  },
+  {
+    "value": "poitevin",
+    "label": "Poitevin",
+    "aliases": []
+  },
+  {
+    "value": "polish_greyhound",
+    "label": "Polish Greyhound",
+    "aliases": [
+      "Chart Polski"
+    ]
+  },
+  {
+    "value": "polish_hound",
+    "label": "Polish Hound",
+    "aliases": [
+      "Ogar Polski"
+    ]
+  },
+  {
+    "value": "polish_hunting_dog",
+    "label": "Polish Hunting Dog",
+    "aliases": [
+      "Gończy Polski"
+    ]
+  },
+  {
+    "value": "polish_lowland_sheepdog",
+    "label": "Polish Lowland Sheepdog",
+    "aliases": [
+      "PON"
+    ]
+  },
+  {
+    "value": "polish_tatra_sheepdog",
+    "label": "Polish Tatra Sheepdog",
+    "aliases": [
+      "Tatra Shepherd"
+    ]
+  },
+  {
+    "value": "pomapoo",
+    "label": "Pomapoo",
+    "aliases": [
+      "Pomeranian Poodle Mix"
+    ]
+  },
+  {
+    "value": "pomchi",
+    "label": "Pomchi",
+    "aliases": [
+      "Pomeranian Chihuahua Mix"
+    ]
+  },
+  {
+    "value": "pomeranian",
+    "label": "Pomeranian",
+    "aliases": [
+      "Pom",
+      "Poms",
+      "Zwergspitz"
+    ]
+  },
+  {
+    "value": "pomsky",
+    "label": "Pomsky",
+    "aliases": [
+      "Pomeranian Husky Mix"
+    ]
+  },
+  {
+    "value": "pont_audemer_spaniel",
+    "label": "Pont-Audemer Spaniel",
+    "aliases": [
+      "Épagneul Pont-Audemer"
+    ]
+  },
+  {
+    "value": "poodle",
+    "label": "Poodle",
+    "aliases": [
+      "Caniche"
+    ]
+  },
+  {
+    "value": "portuguese_podengo",
+    "label": "Portuguese Podengo",
+    "aliases": [
+      "Podengo"
+    ]
+  },
+  {
+    "value": "portuguese_podengo_pequeno",
+    "label": "Portuguese Podengo Pequeno",
+    "aliases": []
+  },
+  {
+    "value": "portuguese_pointer",
+    "label": "Portuguese Pointer",
+    "aliases": [
+      "Perdigueiro Português"
+    ]
+  },
+  {
+    "value": "portuguese_sheepdog",
+    "label": "Portuguese Sheepdog",
+    "aliases": [
+      "Cão da Serra de Aires"
+    ]
+  },
+  {
+    "value": "portuguese_water_dog",
+    "label": "Portuguese Water Dog",
+    "aliases": [
+      "PWD"
+    ]
+  },
+  {
+    "value": "posavac_hound",
+    "label": "Posavac Hound",
+    "aliases": []
+  },
+  {
+    "value": "prazsky_krysarik",
+    "label": "Pražský Krysařík",
+    "aliases": [
+      "Prague Ratter"
+    ]
+  },
+  {
+    "value": "pudelpointer",
+    "label": "Pudelpointer",
+    "aliases": []
+  },
+  {
+    "value": "pug",
+    "label": "Pug",
+    "aliases": [
+      "Mops"
+    ]
+  },
+  {
+    "value": "pugapoo",
+    "label": "Pugapoo",
+    "aliases": [
+      "Pug Poodle Mix"
+    ]
+  },
+  {
+    "value": "puggle",
+    "label": "Puggle",
+    "aliases": [
+      "Pug Beagle Mix"
+    ]
+  },
+  {
+    "value": "puli",
+    "label": "Puli",
+    "aliases": []
+  },
+  {
+    "value": "pumi",
+    "label": "Pumi",
+    "aliases": []
+  },
+  {
+    "value": "pyradoodle",
+    "label": "Pyradoodle",
+    "aliases": [
+      "Great Pyrenees Poodle Mix"
+    ]
+  },
+  {
+    "value": "pyrenean_mastiff",
+    "label": "Pyrenean Mastiff",
+    "aliases": []
+  },
+  {
+    "value": "pyrenean_shepherd",
+    "label": "Pyrenean Shepherd",
+    "aliases": [
+      "Berger des Pyrénées"
+    ]
+  },
+  {
+    "value": "rafeiro_do_alentejo",
+    "label": "Rafeiro do Alentejo",
+    "aliases": [
+      "Portuguese Mastiff"
+    ]
+  },
+  {
+    "value": "rajapalayam",
+    "label": "Rajapalayam",
+    "aliases": []
+  },
+  {
+    "value": "rat_terrier",
+    "label": "Rat Terrier",
+    "aliases": []
+  },
+  {
+    "value": "ratonero_bodeguero_andaluz",
+    "label": "Ratonero Bodeguero Andaluz",
+    "aliases": [
+      "Andalusian Bodeguero"
+    ]
+  },
+  {
+    "value": "ratonero_valenciano",
+    "label": "Ratonero Valenciano",
+    "aliases": [
+      "Gos Rater Valencià"
+    ]
+  },
+  {
+    "value": "redbone_coonhound",
+    "label": "Redbone Coonhound",
+    "aliases": []
+  },
+  {
+    "value": "rhodesian_ridgeback",
+    "label": "Rhodesian Ridgeback",
+    "aliases": [
+      "Ridgeback"
+    ]
+  },
+  {
+    "value": "romanian_bucovina_shepherd_dog",
+    "label": "Romanian Bucovina Shepherd Dog",
+    "aliases": []
+  },
+  {
+    "value": "romanian_carpathian_shepherd_dog",
+    "label": "Romanian Carpathian Shepherd Dog",
+    "aliases": []
+  },
+  {
+    "value": "romanian_mioritic_shepherd_dog",
+    "label": "Romanian Mioritic Shepherd Dog",
+    "aliases": []
+  },
+  {
+    "value": "romanian_raven_shepherd_dog",
+    "label": "Romanian Raven Shepherd Dog",
+    "aliases": []
+  },
+  {
+    "value": "rottweiler",
+    "label": "Rottweiler",
+    "aliases": [
+      "Rottie",
+      "Rotty"
+    ]
+  },
+  {
+    "value": "russell_terrier",
+    "label": "Russell Terrier",
+    "aliases": []
+  },
+  {
+    "value": "russian_spaniel",
+    "label": "Russian Spaniel",
+    "aliases": []
+  },
+  {
+    "value": "russian_toy",
+    "label": "Russian Toy",
+    "aliases": [
+      "Russkiy Toy",
+      "Russian Toy Terrier"
+    ]
+  },
+  {
+    "value": "russian_tsvetnaya_bolonka",
+    "label": "Russian Tsvetnaya Bolonka",
+    "aliases": [
+      "Bolonka"
+    ]
+  },
+  {
+    "value": "russo_european_laika",
+    "label": "Russo-European Laika",
+    "aliases": []
+  },
+  {
+    "value": "saarloos_wolfdog",
+    "label": "Saarloos Wolfdog",
+    "aliases": []
+  },
+  {
+    "value": "saint_bernard",
+    "label": "Saint Bernard",
+    "aliases": [
+      "St Bernard",
+      "St. Bernard"
+    ]
+  },
+  {
+    "value": "saint_miguel_cattle_dog",
+    "label": "Saint Miguel Cattle Dog",
+    "aliases": [
+      "Azores Cattle Dog"
+    ]
+  },
+  {
+    "value": "sakhalin_husky",
+    "label": "Sakhalin Husky",
+    "aliases": [
+      "Karafuto Ken"
+    ]
+  },
+  {
+    "value": "saluki",
+    "label": "Saluki",
+    "aliases": [
+      "Persian Greyhound"
+    ]
+  },
+  {
+    "value": "samoyed",
+    "label": "Samoyed",
+    "aliases": [
+      "Sammy",
+      "Sammy Dog"
+    ]
+  },
+  {
+    "value": "sap_sali",
+    "label": "Sap Sali",
+    "aliases": [
+      "Sapsali",
+      "Sapsaree"
+    ]
+  },
+  {
+    "value": "sardinian_shepherd_dog",
+    "label": "Sardinian Shepherd Dog",
+    "aliases": [
+      "Fonni's Dog"
+    ]
+  },
+  {
+    "value": "schapendoes",
+    "label": "Schapendoes",
+    "aliases": [
+      "Dutch Sheepdog"
+    ]
+  },
+  {
+    "value": "schillerstovare",
+    "label": "Schillerstovare",
+    "aliases": [
+      "Schiller Hound",
+      "Schillerstövare"
+    ]
+  },
+  {
+    "value": "schipperke",
+    "label": "Schipperke",
+    "aliases": []
+  },
+  {
+    "value": "schnoodle",
+    "label": "Schnoodle",
+    "aliases": [
+      "Schnauzer Poodle Mix"
+    ]
+  },
+  {
+    "value": "scottish_deerhound",
+    "label": "Scottish Deerhound",
+    "aliases": [
+      "Deerhound"
+    ]
+  },
+  {
+    "value": "scottish_terrier",
+    "label": "Scottish Terrier",
+    "aliases": [
+      "Scottie"
+    ]
+  },
+  {
+    "value": "sealyham_terrier",
+    "label": "Sealyham Terrier",
+    "aliases": []
+  },
+  {
+    "value": "segugio_italiano",
+    "label": "Segugio Italiano",
+    "aliases": [
+      "Italian Hound"
+    ]
+  },
+  {
+    "value": "segugio_maremmano",
+    "label": "Segugio Maremmano",
+    "aliases": []
+  },
+  {
+    "value": "serbian_hound",
+    "label": "Serbian Hound",
+    "aliases": []
+  },
+  {
+    "value": "serbian_tricolour_hound",
+    "label": "Serbian Tricolour Hound",
+    "aliases": []
+  },
+  {
+    "value": "sharplaninac",
+    "label": "Sharplaninac",
+    "aliases": [
+      "Šarplaninac",
+      "Yugoslavian Shepherd Dog"
+    ]
+  },
+  {
+    "value": "sheepadoodle",
+    "label": "Sheepadoodle",
+    "aliases": [
+      "Old English Sheepdog Poodle Mix"
+    ]
+  },
+  {
+    "value": "shepadoodle",
+    "label": "Shepadoodle",
+    "aliases": [
+      "German Shepherd Poodle Mix"
+    ]
+  },
+  {
+    "value": "shetland_sheepdog",
+    "label": "Shetland Sheepdog",
+    "aliases": [
+      "Sheltie"
+    ]
+  },
+  {
+    "value": "shiba_inu",
+    "label": "Shiba Inu",
+    "aliases": [
+      "Shiba"
+    ]
+  },
+  {
+    "value": "shih_poo",
+    "label": "Shih Poo",
+    "aliases": [
+      "Shih-Poo",
+      "Shih Tzu Poodle Mix"
+    ]
+  },
+  {
+    "value": "shih_tzu",
+    "label": "Shih Tzu",
+    "aliases": [
+      "Shitzu",
+      "Shih-Tzu"
+    ]
+  },
+  {
+    "value": "shikoku",
+    "label": "Shikoku",
+    "aliases": [
+      "Shikoku Ken"
+    ]
+  },
+  {
+    "value": "shorkie",
+    "label": "Shorkie",
+    "aliases": [
+      "Shih Tzu Yorkie Mix"
+    ]
+  },
+  {
+    "value": "siberian_husky",
+    "label": "Siberian Husky",
+    "aliases": [
+      "Husky",
+      "Sibe"
+    ]
+  },
+  {
+    "value": "silken_windhound",
+    "label": "Silken Windhound",
+    "aliases": []
+  },
+  {
+    "value": "silken_windsprite",
+    "label": "Silken Windsprite",
+    "aliases": [
+      "Windsprite"
+    ]
+  },
+  {
+    "value": "silky_terrier",
+    "label": "Silky Terrier",
+    "aliases": [
+      "Australian Silky Terrier"
+    ]
+  },
+  {
+    "value": "singapore_special",
+    "label": "Singapore Special",
+    "aliases": [
+      "SG Special",
+      "Local Mixed Breed",
+      "SS"
+    ]
+  },
+  {
+    "value": "skye_terrier",
+    "label": "Skye Terrier",
+    "aliases": []
+  },
+  {
+    "value": "sloughi",
+    "label": "Sloughi",
+    "aliases": [
+      "Arabian Greyhound"
+    ]
+  },
+  {
+    "value": "slovak_cuvac",
+    "label": "Slovak Cuvac",
+    "aliases": [
+      "Slovenský čuvač"
+    ]
+  },
+  {
+    "value": "slovakian_hound",
+    "label": "Slovakian Hound",
+    "aliases": [
+      "Slovenský kopov"
+    ]
+  },
+  {
+    "value": "slovakian_wirehaired_pointer",
+    "label": "Slovakian Wirehaired Pointer",
+    "aliases": []
+  },
+  {
+    "value": "smaland_hound",
+    "label": "Smaland Hound",
+    "aliases": [
+      "Smålandsstövare"
+    ]
+  },
+  {
+    "value": "small_munsterlander",
+    "label": "Small Munsterlander",
+    "aliases": [
+      "Small Münsterländer"
+    ]
+  },
+  {
+    "value": "small_swiss_hound",
+    "label": "Small Swiss Hound",
+    "aliases": [
+      "Schweizer Niederlaufhund"
+    ]
+  },
+  {
+    "value": "smooth_fox_terrier",
+    "label": "Smooth Fox Terrier",
+    "aliases": []
+  },
+  {
+    "value": "soft_coated_wheaten_terrier",
+    "label": "Soft Coated Wheaten Terrier",
+    "aliases": [
+      "Wheaten Terrier"
+    ]
+  },
+  {
+    "value": "south_russian_ovcharka",
+    "label": "South Russian Ovcharka",
+    "aliases": [
+      "South Russian Shepherd Dog"
+    ]
+  },
+  {
+    "value": "spanish_hound",
+    "label": "Spanish Hound",
+    "aliases": [
+      "Sabueso Español"
+    ]
+  },
+  {
+    "value": "spanish_mastiff",
+    "label": "Spanish Mastiff",
+    "aliases": [
+      "Mastín Español"
+    ]
+  },
+  {
+    "value": "spanish_water_dog",
+    "label": "Spanish Water Dog",
+    "aliases": [
+      "Perro de Agua Español"
+    ]
+  },
+  {
+    "value": "spinone_italiano",
+    "label": "Spinone Italiano",
+    "aliases": [
+      "Italian Spinone"
+    ]
+  },
+  {
+    "value": "springerdoodle",
+    "label": "Springerdoodle",
+    "aliases": [
+      "Springer Spaniel Poodle Mix"
+    ]
+  },
+  {
+    "value": "stabyhoun",
+    "label": "Stabyhoun",
+    "aliases": [
+      "Stabij"
+    ]
+  },
+  {
+    "value": "staffordshire_bull_terrier",
+    "label": "Staffordshire Bull Terrier",
+    "aliases": [
+      "Staffy",
+      "Staffie",
+      "SBT"
+    ]
+  },
+  {
+    "value": "standard_poodle",
+    "label": "Standard Poodle",
+    "aliases": []
+  },
+  {
+    "value": "standard_schnauzer",
+    "label": "Standard Schnauzer",
+    "aliases": [
+      "Schnauzer"
+    ]
+  },
+  {
+    "value": "styrian_coarse_haired_hound",
+    "label": "Styrian Coarse-haired Hound",
+    "aliases": []
+  },
+  {
+    "value": "sussex_spaniel",
+    "label": "Sussex Spaniel",
+    "aliases": []
+  },
+  {
+    "value": "swedish_lapphund",
+    "label": "Swedish Lapphund",
+    "aliases": []
+  },
+  {
+    "value": "swedish_vallhund",
+    "label": "Swedish Vallhund",
+    "aliases": [
+      "Västgötaspets"
+    ]
+  },
+  {
+    "value": "swedish_white_elkhound",
+    "label": "Swedish White Elkhound",
+    "aliases": []
+  },
+  {
+    "value": "swiss_hound",
+    "label": "Swiss Hound",
+    "aliases": [
+      "Schweizer Laufhund"
+    ]
+  },
+  {
+    "value": "taigan",
+    "label": "Taigan",
+    "aliases": []
+  },
+  {
+    "value": "taiwan_dog",
+    "label": "Taiwan Dog",
+    "aliases": [
+      "Formosan Mountain Dog"
+    ]
+  },
+  {
+    "value": "tamaskan_dog",
+    "label": "Tamaskan Dog",
+    "aliases": [
+      "Tamaskan"
+    ]
+  },
+  {
+    "value": "tazy",
+    "label": "Tazy",
+    "aliases": [
+      "Kazakh Tazy"
+    ]
+  },
+  {
+    "value": "teddy_roosevelt_terrier",
+    "label": "Teddy Roosevelt Terrier",
+    "aliases": []
+  },
+  {
+    "value": "telomian",
+    "label": "Telomian",
+    "aliases": []
+  },
+  {
+    "value": "tenterfield_terrier",
+    "label": "Tenterfield Terrier",
+    "aliases": []
+  },
+  {
+    "value": "thai_bangkaew_dog",
+    "label": "Thai Bangkaew Dog",
+    "aliases": [
+      "Bangkaew"
+    ]
+  },
+  {
+    "value": "thai_ridgeback",
+    "label": "Thai Ridgeback",
+    "aliases": []
+  },
+  {
+    "value": "tibetan_kyi_apso",
+    "label": "Tibetan Kyi Apso",
+    "aliases": []
+  },
+  {
+    "value": "tibetan_mastiff",
+    "label": "Tibetan Mastiff",
+    "aliases": []
+  },
+  {
+    "value": "tibetan_spaniel",
+    "label": "Tibetan Spaniel",
+    "aliases": [
+      "Tibbie"
+    ]
+  },
+  {
+    "value": "tibetan_terrier",
+    "label": "Tibetan Terrier",
+    "aliases": []
+  },
+  {
+    "value": "tornjak",
+    "label": "Tornjak",
+    "aliases": []
+  },
+  {
+    "value": "tosa",
+    "label": "Tosa",
+    "aliases": [
+      "Tosa Inu",
+      "Japanese Mastiff"
+    ]
+  },
+  {
+    "value": "toy_fox_terrier",
+    "label": "Toy Fox Terrier",
+    "aliases": [
+      "TFT"
+    ]
+  },
+  {
+    "value": "toy_manchester_terrier",
+    "label": "Toy Manchester Terrier",
+    "aliases": []
+  },
+  {
+    "value": "toy_poodle",
+    "label": "Toy Poodle",
+    "aliases": []
+  },
+  {
+    "value": "transylvanian_hound",
+    "label": "Transylvanian Hound",
+    "aliases": [
+      "Erdélyi kopó"
+    ]
+  },
+  {
+    "value": "treeing_cur",
+    "label": "Treeing Cur",
+    "aliases": []
+  },
+  {
+    "value": "treeing_tennessee_brindle",
+    "label": "Treeing Tennessee Brindle",
+    "aliases": []
+  },
+  {
+    "value": "treeing_walker_coonhound",
+    "label": "Treeing Walker Coonhound",
+    "aliases": []
+  },
+  {
+    "value": "tyrolean_hound",
+    "label": "Tyrolean Hound",
+    "aliases": []
+  },
+  {
+    "value": "unknown",
+    "label": "Unknown",
+    "aliases": [
+      "Not Sure",
+      "Unknown Breed"
+    ]
+  },
+  {
+    "value": "villano_de_las_encartaciones",
+    "label": "Villano de Las Encartaciones",
+    "aliases": []
+  },
+  {
+    "value": "vizsla",
+    "label": "Vizsla",
+    "aliases": [
+      "Hungarian Vizsla"
+    ]
+  },
+  {
+    "value": "volpino_italiano",
+    "label": "Volpino Italiano",
+    "aliases": [
+      "Italian Volpino"
+    ]
+  },
+  {
+    "value": "weimaraner",
+    "label": "Weimaraner",
+    "aliases": [
+      "Weim",
+      "Gray Ghost"
+    ]
+  },
+  {
+    "value": "welsh_sheepdog",
+    "label": "Welsh Sheepdog",
+    "aliases": []
+  },
+  {
+    "value": "welsh_springer_spaniel",
+    "label": "Welsh Springer Spaniel",
+    "aliases": []
+  },
+  {
+    "value": "welsh_terrier",
+    "label": "Welsh Terrier",
+    "aliases": []
+  },
+  {
+    "value": "west_highland_white_terrier",
+    "label": "West Highland White Terrier",
+    "aliases": [
+      "Westie"
+    ]
+  },
+  {
+    "value": "west_siberian_laika",
+    "label": "West Siberian Laika",
+    "aliases": []
+  },
+  {
+    "value": "westphalian_dachsbracke",
+    "label": "Westphalian Dachsbracke",
+    "aliases": []
+  },
+  {
+    "value": "whippet",
+    "label": "Whippet",
+    "aliases": []
+  },
+  {
+    "value": "white_english_bulldog",
+    "label": "White English Bulldog",
+    "aliases": []
+  },
+  {
+    "value": "white_swiss_shepherd_dog",
+    "label": "White Swiss Shepherd Dog",
+    "aliases": [
+      "Berger Blanc Suisse",
+      "White Swiss Shepherd"
+    ]
+  },
+  {
+    "value": "whoodle",
+    "label": "Whoodle",
+    "aliases": [
+      "Wheaten Terrier Poodle Mix"
+    ]
+  },
+  {
+    "value": "wire_fox_terrier",
+    "label": "Wire Fox Terrier",
+    "aliases": []
+  },
+  {
+    "value": "wirehaired_pointing_griffon",
+    "label": "Wirehaired Pointing Griffon",
+    "aliases": [
+      "Korthals Griffon"
+    ]
+  },
+  {
+    "value": "wirehaired_vizsla",
+    "label": "Wirehaired Vizsla",
+    "aliases": []
+  },
+  {
+    "value": "xoloitzcuintli",
+    "label": "Xoloitzcuintli",
+    "aliases": [
+      "Xolo",
+      "Mexican Hairless Dog"
+    ]
+  },
+  {
+    "value": "yakutian_laika",
+    "label": "Yakutian Laika",
+    "aliases": []
+  },
+  {
+    "value": "yorkipoo",
+    "label": "Yorkipoo",
+    "aliases": [
+      "Yorkiepoo",
+      "Yorkshire Terrier Poodle Mix"
+    ]
+  },
+  {
+    "value": "yorkshire_terrier",
+    "label": "Yorkshire Terrier",
+    "aliases": [
+      "Yorkie"
+    ]
+  }
+]

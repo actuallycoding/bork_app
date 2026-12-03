@@ -25,6 +25,7 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    - assets/data/
     - assets/icons/icon_square.png
     - assets/icons/background.png
     - assets/icons/foreground.png

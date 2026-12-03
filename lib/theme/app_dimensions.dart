@@ -21,6 +21,10 @@ class AppDimensions {
   // Form layout
   static const double formMaxWidth = 480;
 
+  // Dialog layout
+  static const double dialogMaxWidth = 432;
+  static const double dialogMaxHeight = 460;
+
   // Borders
   static const double borderWidth = 1.5;
   static const double focusedBorderWidth = 2;

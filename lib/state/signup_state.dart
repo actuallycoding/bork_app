@@ -35,6 +35,10 @@ class SignupState extends ChangeNotifier {
   }
 
   Future<void> _run(Future<void> Function() action) async {
+    if (_isLoading) {
+      throw StateError('A signup operation is already in progress.');
+    }
+
     _isLoading = true;
     _error = null;
     notifyListeners();
